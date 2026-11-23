@@ -37,6 +37,8 @@ import PlannerPage from "../../common/PlannerPage";
 import HubPage from "../../common/HubPage";
 import FuturePlanPage from "../../common/FuturePlanPage";
 import MarkChartPage from "../../common/MarkChartPage";
+import RoutinePage from "../../common/RoutinePage";
+import BulkPrintPage from "../../common/BulkPrintPage";
 const gate = (perm, el) => <PermissionGate perm={perm} showNote>{el}</PermissionGate>;
 
 const ITHeadRoutes = [
@@ -61,5 +63,6 @@ const ITHeadRoutes = [
   { path: "teachers", element: gate("users.manage", <TeachersPage />) }, { path: "teachers/:id", element: gate("users.manage", <TeacherDetailPage />) }, { path: "planner", element: gate("batches.manage", <PlannerPage />) },
   { path: "approvals", element: <HubPage hub="approvals" title="Approvals" /> }, { path: "customize", element: gate("customize.manage", <HubPage hub="customize" title="Customize" />) },
   { path: "guide", element: <GuidePage /> }, { path: "future", element: gate("customize.manage", <FuturePlanPage />) }, { path: "markchart/:id", element: <MarkChartPage /> },
+  { path: "routine", element: <RoutinePage /> }, { path: "results/print", element: <BulkPrintPage /> },
 ];
 export default ITHeadRoutes;

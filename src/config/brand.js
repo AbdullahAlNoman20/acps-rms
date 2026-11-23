@@ -88,6 +88,11 @@ export const FEATURES = {
     what: "Start with Class I to X cards. Open a class to see its sections with class teachers, all its subjects (with marks and who teaches them) and all its students.",
     who: [IT, EA, PR, VP, T], steps: ["Open a class card.", "Use the tabs: Sections, Subjects, Students.", "IT Head: press 'Plan teachers' to assign teachers."], nb: "Numbers update at once when you add students or teachers.", future: "Timetable and room plans can be added to each section.",
   },
+  classRoutine: {
+    name: "Class Routine", icon: FiCalendar, tagline: "Weekly period plan for every class and section.",
+    what: "Pick a class, version and section. Fill each period of each day with a subject; the teacher is filled from the Teacher Planner and can be changed. A teacher cannot be put in two sections at the same time.",
+    who: [IT, T], steps: ["Choose Class, Version and Section.", "Set the period times if needed.", "Choose a subject (and teacher) for every period.", "Press Save routine. Use Print for a copy."], nb: "Teachers can only look at the routine.", future: "Room plan, substitute teacher and exam routine can be added.",
+  },
   studentBook: {
     name: "Student Book", icon: FiUsers, tagline: "Every student: profile, subjects, teachers and results.",
     what: "Search, add, correct and export students. Open a student to see their subjects with the teacher of each, their results and pass rule.",
@@ -154,7 +159,7 @@ export const FEATURES = {
 export const SEGMENT_FEATURE = {
   exams: "examJourney", results: "resultBoard", reports: "reportShelf", ssc: "sscPathway", "year-end": "promotionDesk", extensions: "extraTime", extension: "extraTime",
   corrections: "correctionDesk", grace: "graceDesk", "special-pass": "passSwitch", classes: "classExplorer", students: "studentBook", teachers: "teacherDesk", planner: "teacherPlanner",
-  entry: "marksDesk", attendance: "attendanceBook", "my-class": "resultBoard", sms: "parentConnect", support: "helpDesk", audit: "changeTrail", settings: "safeBox", rules: "ruleStudio",
+  routine: "classRoutine", entry: "marksDesk", attendance: "attendanceBook", "my-class": "resultBoard", sms: "parentConnect", support: "helpDesk", audit: "changeTrail", settings: "safeBox", rules: "ruleStudio",
   labels: "nameStudio", permissions: "accessKeys", setup: "setupCenter", customize: "customizeCenter", approvals: "approvals", guide: "howTo", lists: "schoolLists", future: "futurePlan", markchart: "markBlueprint", contact: "callSchool",
 };
 export const ENTITY_FEATURE = { courses: "subjectLibrary", curriculum: "subjectMap", markDistributions: "markBlueprint", examSchemes: "examPlanner", exams: "examPlanner", gradeTables: "gradeBook", students: "studentBook", teachers: "teacherDesk", users: "accessKeys", batches: "teacherPlanner", customFields: "fieldBuilder", smsTemplates: "parentConnect", boardResults: "sscPathway", statusCodes: "statusCodes" };
@@ -165,7 +170,7 @@ export function featureKeyForPath(pathname) {
   if (!a) return null;
   if (a === "data") return ENTITY_FEATURE[b] || "schoolLists";
   if (a === "students") return b === "import" ? "easyImport" : b === "curriculum" ? "subjectPicker" : "studentBook";
-  if (a === "results" && b === "view") return "transcript";
+  if (a === "results" && (b === "view" || b === "print")) return "transcript";
   return SEGMENT_FEATURE[a] || null;
 }
 

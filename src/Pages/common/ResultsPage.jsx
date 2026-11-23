@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { FiDownload, FiEye } from "react-icons/fi";
+import { FiDownload, FiEye, FiPrinter } from "react-icons/fi";
 import { useResultData } from "../../Components/hooks/useResultData";
 import { useAuth } from "../../Components/hooks/useAuth";
 import { useBasePath } from "../../Components/hooks/useBasePath";
@@ -51,7 +51,10 @@ export default function ResultsPage() {
   return (
     <>
       <PageHeader title={isTeacher ? "My class results" : "Results"} note={isTeacher ? "You can see published results of the section where you are class teacher." : "Choose an exam, a class and see every student's result. Choose 'Aggregate' to see all exams of the year together. Press Transcript to open or print one student's result."}
-        actions={<Button variant="secondary" icon={FiDownload} onClick={() => exportRows(`results-${scope}-${program}`, flat)}>Export Excel</Button>} />
+        actions={<>
+          {user.role === "it_head" && flat.length > 0 && <Button variant="secondary" icon={FiPrinter} to={`${base}/results/print?${new URLSearchParams({ scope, program, version: f.version, section: f.section, group: f.group }).toString()}`}>Print all</Button>}
+          <Button variant="secondary" icon={FiDownload} onClick={() => exportRows(`results-${scope}-${program}`, flat)}>Export Excel</Button>
+        </>} />
       {isTeacher && mine.length === 0 && <NoteBox tone="warning" className="mb-4" title="No class assigned">You are not a class teacher of any section yet. Ask the IT Head to assign you in Teacher batches.</NoteBox>}
       <FilterBar values={{ ...f, scope, program }} onChange={setF} filters={[
         sel("scope", "Exam", [...exams.map((e) => ({ value: e.id, label: `${e.name}${e.status !== "published" ? ` (${e.status.replace("_", " ")})` : ""}` })), { value: "aggregate", label: "Aggregate of the year" }], { allLabel: null }),

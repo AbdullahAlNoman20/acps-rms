@@ -7,7 +7,7 @@ export const NAV = {
   itHead: [
     { group: null, items: [HOME] },
     { group: "Exams", items: [it("examJourney", "exams", "results.view"), it("resultBoard", "results", "results.view"), it("reportShelf", "reports", "reports.view"), it("sscPathway", "ssc", "board.manage"), it("promotionDesk", "year-end", "yearend.prepare")] },
-    { group: "School", items: [it("classExplorer", "classes", "results.view"), it("studentBook", "data/students", "students.manage"), it("teacherDesk", "teachers", "users.manage"), it("teacherPlanner", "planner", "batches.manage")] },
+    { group: "School", items: [it("classExplorer", "classes", "results.view"), it("studentBook", "data/students", "students.manage"), it("teacherDesk", "teachers", "users.manage"), it("teacherPlanner", "planner", "batches.manage"), it("classRoutine", "routine", "results.view")] },
     { group: "Manage", items: [it("approvals", "approvals", "extension.recommend"), it("setupCenter", "setup", "setup.manage"), it("customizeCenter", "customize", "customize.manage"), it("easyImport", "students/import", "students.manage")] },
     { group: "Help", items: [it("helpDesk", "support"), it("howTo", "guide"), it("futurePlan", "future", "customize.manage")] },
     { group: "System", items: [it("changeTrail", "audit", "audit.view"), it("safeBox", "settings")] },
@@ -15,7 +15,7 @@ export const NAV = {
   teacher: [
     { group: null, items: [HOME] },
     { group: "My work", items: [it("marksDesk", "entry", "entry.marks"), it("attendanceBook", "attendance", "attendance.entry"), it("extraTime", "extension", "extension.request"), it("correctionDesk", "corrections", "correction.request")] },
-    { group: "My school", items: [it("classExplorer", "classes", "results.view"), it("resultBoard", "my-class", "results.view", "Class Results"), it("reportShelf", "reports", "reports.view"), it("parentConnect", "sms", "sms.send")] },
+    { group: "My school", items: [it("classExplorer", "classes", "results.view"), it("resultBoard", "my-class", "results.view", "Class Results"), it("reportShelf", "reports", "reports.view"), it("parentConnect", "sms", "sms.send"), it("classRoutine", "routine", "results.view")] },
     { group: "Help", items: [it("helpDesk", "support"), it("howTo", "guide"), it("safeBox", "settings", null, "My Profile")] },
   ],
   authority: [

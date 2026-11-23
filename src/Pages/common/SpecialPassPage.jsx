@@ -29,8 +29,8 @@ function FailRow({ s, res, p33, canSet, onSwitch }) {
       <p className="mt-1 text-sm">With the <b>33 rule</b>: {p33.result === "Pass" ? <span className="font-semibold text-brand-700">Pass, GPA {fix(p33.gpa)} ({p33.letter})</span> : <span className="font-semibold text-crimson-600">still fails ({p33.failed.join(", ")})</span>}</p>
       {canSet && (
         <div className="mt-3 flex flex-col gap-2 sm:flex-row">
-          <input className={ui.input} placeholder="Reason / approval note (optional)" value={reason} onChange={(e) => setReason(e.target.value)} />
-          <Button icon={FiCheckCircle} onClick={() => onSwitch(s, reason)} className="shrink-0">Switch to 33 rule</Button>
+          <input className={ui.input} maxLength={200} placeholder="Reason / approval note (optional)" value={reason} onChange={(e) => setReason(e.target.value)} />
+          <Button icon={FiCheckCircle} disabled={p33.result !== "Pass"} onClick={() => onSwitch(s, reason)} className="shrink-0">Switch to 33 rule</Button>
         </div>
       )}
     </div>

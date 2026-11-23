@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { FiArrowRight, FiCheckCircle } from "react-icons/fi";
 import { useCollections } from "../../../../Components/hooks/useCollection";
 import { useAuth } from "../../../../Components/hooks/useAuth";
+import { canWorkOnBatch } from "../../../../Components/utils/classTeacher";
 import PageHeader from "../../../../Components/Shared/PageHeader";
 import Card from "../../../../Components/Shared/Card";
 import StatusBadge from "../../../../Components/Shared/StatusBadge";
@@ -15,7 +16,7 @@ export default function TeacherDashboard() {
   const { user } = useAuth();
   const { data, loading } = useCollections(["batches", "exams", "submissions", "courses"]);
   if (loading) return <Loader />;
-  const mine = data.batches.filter((b) => b.teacherId === user.teacherId && b.courseCode !== "*");
+  const mine = data.batches.filter((b) => canWorkOnBatch(data.batches, user.teacherId, b) && b.courseCode !== "*");
   const classOf = data.batches.filter((b) => b.teacherId === user.teacherId && b.isClassTeacher === "Yes");
   const open = data.exams.filter((e) => e.status === "entry_open");
   const cn = (c) => data.courses.find((x) => x.code === c)?.name || c;

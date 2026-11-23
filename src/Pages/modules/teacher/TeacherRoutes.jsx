@@ -21,6 +21,7 @@ import ClassesPage from "../../common/ClassesPage";
 import ClassDetailPage from "../../common/ClassDetailPage";
 import StudentDetailPage from "../../common/StudentDetailPage";
 import GuidePage from "../../common/GuidePage";
+import RoutinePage from "../../common/RoutinePage";
 const TeacherRoutes = [
   { index: true, element: <Navigate to="dashboard" replace /> },
   { path: "dashboard", element: <TeacherDashboard /> },
@@ -33,6 +34,6 @@ const TeacherRoutes = [
   { path: "sms", element: <SmsPage /> },
   { path: "support", element: <TicketsPage /> }, { path: "support/new", element: <TicketNewPage /> }, { path: "support/:id", element: <TicketDetailPage /> },
   { path: "settings", element: <SettingsPage /> },
-  { path: "classes", element: <ClassesPage /> }, { path: "classes/:program", element: <ClassDetailPage /> }, { path: "students/:id", element: <StudentDetailPage /> }, { path: "guide", element: <GuidePage /> },
+  { path: "classes", element: <ClassesPage /> }, { path: "classes/:program", element: <ClassDetailPage /> }, { path: "students/:id", element: <StudentDetailPage /> }, { path: "guide", element: <GuidePage /> }, { path: "routine", element: <RoutinePage /> },
 ];
 export default TeacherRoutes;

@@ -6,6 +6,7 @@ import { useAuth } from "../../../../Components/hooks/useAuth";
 import { useToast } from "../../../../Components/hooks/useToast";
 import { useBasePath } from "../../../../Components/hooks/useBasePath";
 import { api } from "../../../../Components/services/api";
+import { canWorkOnBatch } from "../../../../Components/utils/classTeacher";
 import { evaluate } from "../../../../engine/expression";
 import { DEFAULT_FORMULAS } from "../../../../engine/calc";
 import { daysLeft, fmtDate, today } from "../../../../Components/utils/format";
@@ -45,7 +46,7 @@ export default function EntryGridPage() {
 
   if (loading || !vals) return (loading || !ctx ? (loading ? <Loader /> : <><PageHeader title="Not found" /><NoteBox tone="warning">This batch or exam does not exist.</NoteBox></>) : <Loader />);
   const sub = data.submissions.find((s) => s.id === `${examId}|${batchId}`);
-  const mineBatch = batch.teacherId === user.teacherId;
+  const mineBatch = canWorkOnBatch(data.batches, user.teacherId, batch);
   const granted = !!batch.grantUntil && daysLeft(batch.grantUntil) >= 0 && exam.status !== "published";
   const timeOk = (exam.status === "entry_open" && daysLeft(exam.entryEnd) >= 0) || granted;
   const allowed = batch.canEnter !== "No";

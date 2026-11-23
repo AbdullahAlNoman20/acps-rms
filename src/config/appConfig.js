@@ -12,5 +12,4 @@ export const COLLECTIONS = [
   "settings", "labels", "customFields", "branches", "versions", "programs", "groups", "shifts", "sections", "sessions",
   "courses", "curriculum", "markDistributions", "gradeTables", "statusCodes", "ruleParams", "ruleFormulas", "ruleConditions",
   "examSchemes", "exams", "students", "teachers", "users", "batches", "marks", "submissions", "attendance", "extensions",
-  "corrections", "grace", "boardResults", "smsTemplates", "smsLog", "tickets", "audit", "permissions", "yearEnd",
-];
+  "corrections", "grace", "boardResults", "smsTemplates", "smsLog", "tickets", "audit", "permissions", "yearEnd", "notifications", "routines",];
