@@ -17,3 +17,5 @@
   .print-sheet { border: none !important; box-shadow: none !important; }
   @page { size: A4; margin: 10mm; }
 }
+.no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

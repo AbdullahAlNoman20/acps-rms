@@ -30,7 +30,7 @@ export default function Sidebar({ nav, base, open, onClose }) {
         <div className="min-w-0 leading-tight"><p className="truncate text-sm font-bold">{BRAND.name}</p><p className="truncate text-[11px] text-white/60">Adamjee Cantonment Public School</p></div>
         <button type="button" onClick={onClose} aria-label="Close menu" className="ml-auto rounded p-1.5 text-white/70 hover:bg-white/10 md:hidden"><FiX size={18} /></button>
       </div>
-      <nav className="flex-1 space-y-1 overflow-y-auto overscroll-contain p-3">
+      <nav className="no-scrollbar flex-1 space-y-1 overflow-y-auto overscroll-contain p-3">
         {sections.map((s, i) => (
           <div key={s.group || i} className={s.group ? "pt-2" : ""}>
             {s.group && (
