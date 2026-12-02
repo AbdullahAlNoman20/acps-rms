@@ -1,0 +1,29 @@
+[
+ {
+  "id": "TR-1",
+  "name": "Route 1 - Mirpur Cantonment",
+  "vehicleNo": "Dhaka Metro-Ba 11-2233",
+  "driver": "Md. Alamgir",
+  "driverPhone": "01711-100200",
+  "monthlyFee": 1500,
+  "stops": "Stop A, Stop B, Stop C"
+ },
+ {
+  "id": "TR-2",
+  "name": "Route 2 - Banani / Gulshan",
+  "vehicleNo": "Dhaka Metro-Cha 14-5566",
+  "driver": "Md. Jashim",
+  "driverPhone": "01811-300400",
+  "monthlyFee": 1800,
+  "stops": "Stop A, Stop B, Stop C"
+ },
+ {
+  "id": "TR-3",
+  "name": "Route 3 - Mohakhali",
+  "vehicleNo": "Dhaka Metro-Ba 12-7788",
+  "driver": "Md. Rubel",
+  "driverPhone": "01911-500600",
+  "monthlyFee": 1600,
+  "stops": "Stop A, Stop B, Stop C"
+ }
+]

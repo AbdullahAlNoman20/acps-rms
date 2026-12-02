@@ -4,7 +4,7 @@ import { buildCtx } from "../../engine/calc";
 
 export const RESULT_COLLECTIONS = [
   "students", "markDistributions", "marks", "ruleParams", "ruleFormulas", "ruleConditions", "gradeTables", "statusCodes",
-  "grace", "attendance", "exams", "examSchemes", "programs", "versions", "sections", "groups", "courses", "settings",
+  "grace", "attendance", "exams", "examSchemes", "programs", "versions", "sections", "groups", "courses", "settings", "meritSettings", "examConfigs",
 ];
 
 // One hook that gives any page everything it needs to calculate results.

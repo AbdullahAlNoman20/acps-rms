@@ -1,0 +1,110 @@
+[
+ {
+  "id": "IT-1",
+  "code": "PEN-01",
+  "name": "Ball pen (blue)",
+  "category": "Stationery",
+  "unit": "box",
+  "reorderLevel": 10,
+  "location": "Main store"
+ },
+ {
+  "id": "IT-2",
+  "code": "PAP-A4",
+  "name": "A4 paper",
+  "category": "Stationery",
+  "unit": "ream",
+  "reorderLevel": 20,
+  "location": "Main store"
+ },
+ {
+  "id": "IT-3",
+  "code": "MRK-01",
+  "name": "Whiteboard marker",
+  "category": "Stationery",
+  "unit": "box",
+  "reorderLevel": 8,
+  "location": "Main store"
+ },
+ {
+  "id": "IT-4",
+  "code": "CHK-01",
+  "name": "Chalk",
+  "category": "Stationery",
+  "unit": "box",
+  "reorderLevel": 10,
+  "location": "Main store"
+ },
+ {
+  "id": "IT-5",
+  "code": "CHR-01",
+  "name": "Student chair",
+  "category": "Furniture",
+  "unit": "pcs",
+  "reorderLevel": 5,
+  "location": "Main store"
+ },
+ {
+  "id": "IT-6",
+  "code": "DSK-01",
+  "name": "Student desk",
+  "category": "Furniture",
+  "unit": "pcs",
+  "reorderLevel": 5,
+  "location": "Main store"
+ },
+ {
+  "id": "IT-7",
+  "code": "TON-01",
+  "name": "Printer toner",
+  "category": "IT Equipment",
+  "unit": "pcs",
+  "reorderLevel": 3,
+  "location": "Main store"
+ },
+ {
+  "id": "IT-8",
+  "code": "CBL-01",
+  "name": "LAN cable",
+  "category": "IT Equipment",
+  "unit": "roll",
+  "reorderLevel": 2,
+  "location": "Main store"
+ },
+ {
+  "id": "IT-9",
+  "code": "FLR-01",
+  "name": "Floor cleaner",
+  "category": "Cleaning",
+  "unit": "bottle",
+  "reorderLevel": 6,
+  "location": "Main store"
+ },
+ {
+  "id": "IT-10",
+  "code": "TSU-01",
+  "name": "Tissue box",
+  "category": "Cleaning",
+  "unit": "box",
+  "reorderLevel": 10,
+  "location": "Main store"
+ },
+ {
+  "id": "IT-11",
+  "code": "CHM-01",
+  "name": "Lab chemical set",
+  "category": "Lab Materials",
+  "unit": "set",
+  "reorderLevel": 2,
+  "location": "Main store"
+ },
+ {
+  "id": "IT-12",
+  "code": "BKR-01",
+  "name": "Beaker 250ml",
+  "category": "Lab Materials",
+  "unit": "pcs",
+  "reorderLevel": 10,
+  "location": "Main store"
+ }
+]

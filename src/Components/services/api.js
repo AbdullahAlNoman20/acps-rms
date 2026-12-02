@@ -27,6 +27,10 @@ export const api = {
     const items = await dataStore.load(name);
     dataStore.save(name, items.filter((i) => i.id !== id)); await audit("delete", name, id);
   },
+  async removeMany(name, ids, detail = "") {
+    const drop = new Set(ids); const all = await dataStore.load(name);
+    dataStore.save(name, all.filter((i) => !drop.has(i.id))); await audit("delete", name, `${drop.size} item(s)`, detail);
+  },
   async replace(name, items, detail = "") { dataStore.save(name, items); await audit("replace", name, "*", detail); },
   async upsertMany(name, recs, detail = "") {
     const items = await dataStore.load(name);

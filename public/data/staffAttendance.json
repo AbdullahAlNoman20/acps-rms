@@ -1,0 +1,272 @@
+[
+ {
+  "id": "2026-11-23|E1001",
+  "date": "2026-11-23",
+  "employeeId": "E1001",
+  "checkIn": "",
+  "checkOut": "",
+  "status": "Absent",
+  "lateMinutes": 27
+ },
+ {
+  "id": "2026-11-24|E1001",
+  "date": "2026-11-24",
+  "employeeId": "E1001",
+  "checkIn": "07:08",
+  "checkOut": "",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-23|E1002",
+  "date": "2026-11-23",
+  "employeeId": "E1002",
+  "checkIn": "07:08",
+  "checkOut": "13:35",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-24|E1002",
+  "date": "2026-11-24",
+  "employeeId": "E1002",
+  "checkIn": "07:08",
+  "checkOut": "",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-23|E1003",
+  "date": "2026-11-23",
+  "employeeId": "E1003",
+  "checkIn": "07:08",
+  "checkOut": "13:35",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-24|E1003",
+  "date": "2026-11-24",
+  "employeeId": "E1003",
+  "checkIn": "07:08",
+  "checkOut": "",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-23|E1004",
+  "date": "2026-11-23",
+  "employeeId": "E1004",
+  "checkIn": "07:08",
+  "checkOut": "13:35",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-24|E1004",
+  "date": "2026-11-24",
+  "employeeId": "E1004",
+  "checkIn": "07:08",
+  "checkOut": "",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-23|E1005",
+  "date": "2026-11-23",
+  "employeeId": "E1005",
+  "checkIn": "07:08",
+  "checkOut": "13:35",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-24|E1005",
+  "date": "2026-11-24",
+  "employeeId": "E1005",
+  "checkIn": "07:08",
+  "checkOut": "",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-23|E1006",
+  "date": "2026-11-23",
+  "employeeId": "E1006",
+  "checkIn": "07:08",
+  "checkOut": "13:35",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-24|E1006",
+  "date": "2026-11-24",
+  "employeeId": "E1006",
+  "checkIn": "07:42",
+  "checkOut": "",
+  "status": "Late",
+  "lateMinutes": 27
+ },
+ {
+  "id": "2026-11-23|E1007",
+  "date": "2026-11-23",
+  "employeeId": "E1007",
+  "checkIn": "07:42",
+  "checkOut": "13:35",
+  "status": "Late",
+  "lateMinutes": 27
+ },
+ {
+  "id": "2026-11-24|E1007",
+  "date": "2026-11-24",
+  "employeeId": "E1007",
+  "checkIn": "",
+  "checkOut": "",
+  "status": "Absent",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-23|E1008",
+  "date": "2026-11-23",
+  "employeeId": "E1008",
+  "checkIn": "07:08",
+  "checkOut": "13:35",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-24|E1008",
+  "date": "2026-11-24",
+  "employeeId": "E1008",
+  "checkIn": "07:08",
+  "checkOut": "",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-23|E1101",
+  "date": "2026-11-23",
+  "employeeId": "E1101",
+  "checkIn": "07:08",
+  "checkOut": "13:35",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-24|E1101",
+  "date": "2026-11-24",
+  "employeeId": "E1101",
+  "checkIn": "07:08",
+  "checkOut": "",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-23|E1102",
+  "date": "2026-11-23",
+  "employeeId": "E1102",
+  "checkIn": "07:08",
+  "checkOut": "13:35",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-24|E1102",
+  "date": "2026-11-24",
+  "employeeId": "E1102",
+  "checkIn": "07:08",
+  "checkOut": "",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-23|E1103",
+  "date": "2026-11-23",
+  "employeeId": "E1103",
+  "checkIn": "07:08",
+  "checkOut": "13:35",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-24|E1103",
+  "date": "2026-11-24",
+  "employeeId": "E1103",
+  "checkIn": "07:08",
+  "checkOut": "",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-23|E1104",
+  "date": "2026-11-23",
+  "employeeId": "E1104",
+  "checkIn": "07:08",
+  "checkOut": "13:35",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-24|E1104",
+  "date": "2026-11-24",
+  "employeeId": "E1104",
+  "checkIn": "07:42",
+  "checkOut": "",
+  "status": "Late",
+  "lateMinutes": 27
+ },
+ {
+  "id": "2026-11-23|E1105",
+  "date": "2026-11-23",
+  "employeeId": "E1105",
+  "checkIn": "07:42",
+  "checkOut": "13:35",
+  "status": "Late",
+  "lateMinutes": 27
+ },
+ {
+  "id": "2026-11-24|E1105",
+  "date": "2026-11-24",
+  "employeeId": "E1105",
+  "checkIn": "07:08",
+  "checkOut": "",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-23|E1106",
+  "date": "2026-11-23",
+  "employeeId": "E1106",
+  "checkIn": "",
+  "checkOut": "",
+  "status": "Absent",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-24|E1106",
+  "date": "2026-11-24",
+  "employeeId": "E1106",
+  "checkIn": "07:08",
+  "checkOut": "",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-23|E1107",
+  "date": "2026-11-23",
+  "employeeId": "E1107",
+  "checkIn": "07:08",
+  "checkOut": "13:35",
+  "status": "Present",
+  "lateMinutes": 0
+ },
+ {
+  "id": "2026-11-24|E1107",
+  "date": "2026-11-24",
+  "employeeId": "E1107",
+  "checkIn": "07:08",
+  "checkOut": "",
+  "status": "Present",
+  "lateMinutes": 0
+ }
+]

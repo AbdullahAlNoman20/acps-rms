@@ -1,0 +1,37 @@
+[
+ {
+  "id": "SV-1",
+  "employeeId": "E1001",
+  "date": "2010-01-15",
+  "event": "Joining",
+  "detail": "Joined as Assistant Teacher"
+ },
+ {
+  "id": "SV-2",
+  "employeeId": "E1001",
+  "date": "2018-07-01",
+  "event": "Promotion",
+  "detail": "Promoted to Senior Teacher"
+ },
+ {
+  "id": "SV-3",
+  "employeeId": "E1002",
+  "date": "2011-01-15",
+  "event": "Joining",
+  "detail": "Joined as Assistant Teacher"
+ },
+ {
+  "id": "SV-4",
+  "employeeId": "E1101",
+  "date": "2012-03-01",
+  "event": "Joining",
+  "detail": "Joined as Accountant"
+ },
+ {
+  "id": "SV-5",
+  "employeeId": "E1101",
+  "date": "2024-01-01",
+  "event": "Increment",
+  "detail": "Annual increment"
+ }
+]

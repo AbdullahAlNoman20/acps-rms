@@ -1,0 +1,82 @@
+[
+ {
+  "id": "TX-1",
+  "receiptNo": "MR-261100",
+  "studentId": "260001",
+  "date": "2026-11-08",
+  "items": "Tuition fee 2026-11",
+  "total": 1800,
+  "method": "Cash",
+  "collectedBy": "Accounts Office"
+ },
+ {
+  "id": "TX-2",
+  "receiptNo": "MR-261101",
+  "studentId": "260002",
+  "date": "2026-11-08",
+  "items": "Tuition fee 2026-11",
+  "total": 900,
+  "method": "bKash",
+  "collectedBy": "Accounts Office"
+ },
+ {
+  "id": "TX-3",
+  "receiptNo": "MR-261102",
+  "studentId": "260004",
+  "date": "2026-11-08",
+  "items": "Tuition fee 2026-11",
+  "total": 1800,
+  "method": "Cash",
+  "collectedBy": "Accounts Office"
+ },
+ {
+  "id": "TX-4",
+  "receiptNo": "MR-261103",
+  "studentId": "260005",
+  "date": "2026-11-08",
+  "items": "Tuition fee 2026-11",
+  "total": 900,
+  "method": "Bank",
+  "collectedBy": "Accounts Office"
+ },
+ {
+  "id": "TX-5",
+  "receiptNo": "MR-261104",
+  "studentId": "260007",
+  "date": "2026-11-15",
+  "items": "Tuition fee 2026-11",
+  "total": 1800,
+  "method": "Cash",
+  "collectedBy": "Accounts Office"
+ },
+ {
+  "id": "TX-6",
+  "receiptNo": "MR-261105",
+  "studentId": "260008",
+  "date": "2026-11-15",
+  "items": "Tuition fee 2026-11",
+  "total": 900,
+  "method": "bKash",
+  "collectedBy": "Accounts Office"
+ },
+ {
+  "id": "TX-7",
+  "receiptNo": "MR-261106",
+  "studentId": "260010",
+  "date": "2026-11-15",
+  "items": "Tuition fee 2026-11",
+  "total": 1800,
+  "method": "Cash",
+  "collectedBy": "Accounts Office"
+ },
+ {
+  "id": "TX-8",
+  "receiptNo": "MR-261107",
+  "studentId": "260011",
+  "date": "2026-11-15",
+  "items": "Tuition fee 2026-11",
+  "total": 900,
+  "method": "Bank",
+  "collectedBy": "Accounts Office"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "VS-1",
+  "date": "2026-11-24",
+  "name": "Md. Anwar Hossain",
+  "phone": "01711-808080",
+  "idNo": "",
+  "purpose": "Parent meeting",
+  "meetWith": "Class teacher IX-A",
+  "inTime": "09:10",
+  "outTime": "09:40",
+  "status": "Out"
+ },
+ {
+  "id": "VS-2",
+  "date": "2026-11-24",
+  "name": "Kamrul Islam",
+  "phone": "01811-909090",
+  "idNo": "",
+  "purpose": "Book supply",
+  "meetWith": "Library",
+  "inTime": "10:00",
+  "outTime": "10:25",
+  "status": "Out"
+ },
+ {
+  "id": "VS-3",
+  "date": "2026-11-24",
+  "name": "Sharmin Akter",
+  "phone": "01911-707070",
+  "idNo": "",
+  "purpose": "Admission enquiry",
+  "meetWith": "Admission office",
+  "inTime": "11:15",
+  "outTime": "",
+  "status": "In"
+ },
+ {
+  "id": "VS-4",
+  "date": "2026-11-24",
+  "name": "Md. Alauddin",
+  "phone": "01511-606060",
+  "idNo": "",
+  "purpose": "Repair work",
+  "meetWith": "IT Officer",
+  "inTime": "12:00",
+  "outTime": "",
+  "status": "In"
+ }
+]

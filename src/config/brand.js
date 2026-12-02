@@ -73,11 +73,6 @@ export const FEATURES = {
     what: "Tabulation sheet, Merit list, Subject-wise result, Fail list, Grade sheet, Progress report, Teacher marks sheet and the Mark Blueprint chart.",
     who: [IT, EA, PR, VP, T], steps: ["Choose a report card.", "Choose exam and class.", "Press Print or Export Excel."], nb: "Reports need marks to be entered first.", future: "New reports can be added without changing the other pages.",
   },
-  sscPathway: {
-    name: "SSC Pathway", icon: FiFlag, tagline: "Class X: school exams, eligibility list and Board results.",
-    what: "Class X has four school exams (First, Second, Pre-Test, Final Test). The rule 'who can sit for SSC' is automatic and editable. The Board result is typed in after the Board publishes it.",
-    who: [IT, EA, PR], steps: ["Open the 'Who can sit for SSC' tab to see the list.", "Press 'Form fill-up list' to export eligible students.", "After the Board result: open 'SSC Board results' and press Add or edit."], nb: "Eligibility rule: pass the Final Test and attendance 50% (change in Rule Studio).", future: "Board result import from the Board's Excel file.",
-  },
   promotionDesk: {
     name: "Promotion Desk", icon: FiTrendingUp, tagline: "Year-end promotion in three calm steps.",
     what: "Decisions (Promoted, Re-exam, Repeat, Hold, Passed Out) come from editable rules. Principal approves, then one button moves students to the next class with new roll by merit and starts the new session.",
@@ -91,7 +86,7 @@ export const FEATURES = {
   classRoutine: {
     name: "Class Routine", icon: FiCalendar, tagline: "Weekly period plan for every class and section.",
     what: "Pick a class, version and section. Fill each period of each day with a subject; the teacher is filled from the Teacher Planner and can be changed. A teacher cannot be put in two sections at the same time.",
-    who: [IT, T], steps: ["Choose Class, Version and Section.", "Set the period times if needed.", "Choose a subject (and teacher) for every period.", "Press Save routine. Use Print for a copy."], nb: "Teachers can only look at the routine.", future: "Room plan, substitute teacher and exam routine can be added.",
+    who: [IT, T], steps: ["Choose Class, Version and Section.", "Set the period times if needed.", "Choose a subject (and teacher) for every period.", "Press Save routine. Use Print for a copy."], nb: "Teachers can only look at the routine.", future: "Room plan and substitute teacher are in CRMS.",
   },
   studentBook: {
     name: "Student Book", icon: FiUsers, tagline: "Every student: profile, subjects, teachers and results.",
@@ -126,7 +121,7 @@ export const FEATURES = {
     what: "For each class and group: full marks, pass marks (45 and 33), parts (Objective, Subjective, Practical, Monthly), conversion percent, joint subjects and the 4th-subject rule. Copy, edit and print the chart.",
     who: [IT], steps: ["Open a blueprint or press Copy to start from an existing one.", "Change subjects, marks and parts.", "Press 'Fill 33 pass marks' to compute the 33 set.", "Press Save. Use 'Chart' to print."], nb: "New subject after marks entry? Add it here - students show 'Incomplete' until marks are entered.", future: "Version history: see who changed a blueprint and restore an older one.",
   },
-  examPlanner: { name: "Exam Planner", icon: FiCalendar, tagline: "Decide which exams each class has and how much each counts.", what: "Class I-IX: First, Second, Final. Class X: First, Second, Pre-Test, Final Test, then SSC. Change exams and weights any time.", who: [IT], steps: ["Open a scheme.", "Add, remove or change exams and weights.", "Make sure school exams add to 100.", "Save."], nb: "Class X weights 20/20/25/35 are a suggestion.", future: "Exam routine and seat plan can attach to each exam." },
+  examPlanner: { name: "Exam Planner", icon: FiCalendar, tagline: "Decide which exams each class has and how much each counts.", what: "Class I-IX: First, Second, Final. Class X: First, Second, Pre-Test, Final Test. Change exams and weights any time.", who: [IT], steps: ["Open a scheme.", "Add, remove or change exams and weights.", "Make sure school exams add to 100.", "Save."], nb: "Class X weights 20/20/25/35 are a suggestion.", future: "Exam routine and seat plan can attach to each exam." },
   subjectMap: { name: "Subject Map", icon: FiBookOpen, tagline: "Which subjects each class and group studies.", what: "Main, optional and 4th-subject roles for every class and group.", who: [IT], steps: ["Open a map or Add.", "Add subjects and choose the role.", "Save."], nb: "'main or fourth' = counted as main unless the student picks it as 4th.", future: "Elective subject limits per group." },
   subjectLibrary: { name: "Subject Library", icon: FiList, tagline: "The master list of all subjects and Board codes.", what: "Add or correct a subject. The code is also its ID.", who: [IT], steps: ["Press Add course.", "Type code and name.", "Choose type and save."], nb: "Use Board codes (Math 109).", future: "Bangla names and Board syllabus links." },
   gradeBook: { name: "Grade Book", icon: FiAward, tagline: "Marks range to grade and grade point.", what: "Separate tables for the 45 rule, the 33 rule and the final GPA letter.", who: [IT], steps: ["Open a table.", "Edit rows (from marks, letter, grade point).", "Save."], nb: "A mark below the last row is F.", future: "Different tables for primary and secondary if the school needs them." },
@@ -134,7 +129,7 @@ export const FEATURES = {
   statusCodes: { name: "Status Codes", icon: FiTag, tagline: "Absent, Withheld, Transferred... and what each does.", what: "Codes a teacher can choose instead of marks.", who: [IT], steps: ["Add or edit a code.", "Choose the effect (zero marks).", "Save."], nb: "Codes AB, EX, WH, EXP, TR give 0 marks and 0 GP.", future: "Auto-fill from the Absent Notification module." },
   ruleStudio: {
     name: "Rule Studio", icon: FiSliders, tagline: "Change any rule, number or formula yourself.",
-    what: "Numbers (pass percent, grace limit), formulas with a test box, and IF-THEN conditions for promotion, SSC eligibility and report flags. No developer needed when the management changes a rule.",
+    what: "Numbers (pass percent, grace limit), formulas with a test box, and IF-THEN conditions for promotion and report flags. No developer needed when the management changes a rule.",
     who: [IT], steps: ["Numbers tab: change a value, press Save.", "Formulas tab: edit, type test numbers, check the answer, Save.", "Conditions tab: edit IF and THEN lines, Save.", "Calculate again to see new results."], nb: "Use 'Reset to original' if you are unsure.", future: "Rule history with 'who changed what' and one-tap restore.",
   },
   nameStudio: { name: "Name Studio", icon: FiTag, tagline: "Rename any menu, title or column.", what: "Type a new name (for example in Bangla) and it changes everywhere.", who: [IT], steps: ["Search the name.", "Type the new name.", "Press Save names."], nb: "Empty box = original name.", future: "Full Bangla language pack." },
@@ -157,12 +152,12 @@ export const FEATURES = {
 
 // URL piece -> feature (used by PageHeader to show the brand name, tagline and How to use box)
 export const SEGMENT_FEATURE = {
-  exams: "examJourney", results: "resultBoard", reports: "reportShelf", ssc: "sscPathway", "year-end": "promotionDesk", extensions: "extraTime", extension: "extraTime",
+  exams: "examJourney", results: "resultBoard", reports: "reportShelf", "year-end": "promotionDesk", extensions: "extraTime", extension: "extraTime",
   corrections: "correctionDesk", grace: "graceDesk", "special-pass": "passSwitch", classes: "classExplorer", students: "studentBook", teachers: "teacherDesk", planner: "teacherPlanner",
-  routine: "classRoutine", entry: "marksDesk", attendance: "attendanceBook", "my-class": "resultBoard", sms: "parentConnect", support: "helpDesk", audit: "changeTrail", settings: "safeBox", rules: "ruleStudio",
+  routine: "classRoutine", "teacher-routine": "classRoutine", entry: "marksDesk", attendance: "attendanceBook", "my-class": "resultBoard", sms: "parentConnect", support: "helpDesk", audit: "changeTrail", settings: "safeBox", rules: "ruleStudio",
   labels: "nameStudio", permissions: "accessKeys", setup: "setupCenter", customize: "customizeCenter", approvals: "approvals", guide: "howTo", lists: "schoolLists", future: "futurePlan", markchart: "markBlueprint", contact: "callSchool",
 };
-export const ENTITY_FEATURE = { courses: "subjectLibrary", curriculum: "subjectMap", markDistributions: "markBlueprint", examSchemes: "examPlanner", exams: "examPlanner", gradeTables: "gradeBook", students: "studentBook", teachers: "teacherDesk", users: "accessKeys", batches: "teacherPlanner", customFields: "fieldBuilder", smsTemplates: "parentConnect", boardResults: "sscPathway", statusCodes: "statusCodes" };
+export const ENTITY_FEATURE = { courses: "subjectLibrary", curriculum: "subjectMap", markDistributions: "markBlueprint", examSchemes: "examPlanner", exams: "examPlanner", gradeTables: "gradeBook", students: "studentBook", teachers: "teacherDesk", users: "accessKeys", batches: "teacherPlanner", customFields: "fieldBuilder", smsTemplates: "parentConnect", statusCodes: "statusCodes" };
 
 export function featureKeyForPath(pathname) {
   const parts = pathname.split("/").filter(Boolean).slice(2);

@@ -18,7 +18,7 @@ import Loader from "../../Components/Shared/Loader";
 
 const CORE = ["passStandard", "passSpecial", "gpaCap", "roundDecimals", "graceMaxMarks", "graceMaxSubjects", "minAttendance", "entryDays", "maxExtensions", "tieBreak"];
 const DECISIONS = ["Promoted", "Re-exam", "Repeat", "Hold", "Passed Out"];
-const SCOPES = [{ value: "result", label: "Result flags" }, { value: "promotion", label: "Promotion" }, { value: "ssc", label: "SSC eligibility" }];
+const SCOPES = [{ value: "result", label: "Result flags" }, { value: "promotion", label: "Promotion" }];
 const Reset = ({ name, label, onDone }) => <ConfirmButton variant="secondary" size="sm" icon={FiRotateCcw} label={label} confirmText="Go back to the original values?" onConfirm={async () => { await dataStore.reset(name); onDone(); }} />;
 
 function ParamsTab({ items }) {
@@ -86,7 +86,7 @@ function ConditionsTab({ items }) {
   const toast = useToast(); const [list, setList] = useState(items); const [scope, setScope] = useState("promotion");
   useEffect(() => setList(items), [items]);
   const upd = (id, fn) => setList(list.map((c) => (c.id === id ? fn(c) : c)));
-  const add = () => setList([...list, { id: makeId("COND"), scope, label: "New condition", enabled: "Yes", when: [{ field: "gpa", op: "<", value: "2" }], then: { action: scope === "promotion" ? "decision" : scope === "ssc" ? "eligibility" : "flag", value: scope === "promotion" ? "Hold" : scope === "ssc" ? "Not eligible" : "Flag" } }]);
+  const add = () => setList([...list, { id: makeId("COND"), scope, label: "New condition", enabled: "Yes", when: [{ field: "gpa", op: "<", value: "2" }], then: { action: scope === "promotion" ? "decision" : "flag", value: scope === "promotion" ? "Hold" : "Flag" } }]);
   const save = async () => { await api.replace("ruleConditions", list, "Conditions changed"); toast.push("Saved. New results use these conditions."); };
   const shown = list.filter((c) => c.scope === scope);
   const sel = (value, opts, onChange, w = "") => <select className={`${ui.input} ${w}`} value={value} onChange={(e) => onChange(e.target.value)}>{opts.map((o) => <option key={o.value ?? o} value={o.value ?? o}>{o.label ?? o}</option>)}</select>;

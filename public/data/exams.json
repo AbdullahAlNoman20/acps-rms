@@ -143,21 +143,5 @@
   "extensionsUsed": 0,
   "note": "Sent to Principal/VP on 2 Nov 2026",
   "signatures": []
- },
- {
-  "id": "2026-ssc",
-  "session": "2026",
-  "key": "ssc",
-  "name": "SSC (Board Exam)",
-  "type": "board",
-  "programs": [
-   "X"
-  ],
-  "status": "board",
-  "entryStart": "2027-02-01",
-  "entryEnd": "2027-05-30",
-  "extensionsUsed": 0,
-  "note": "Board result is entered by the IT Head after the Board publishes it.",
-  "signatures": []
  }
 ]

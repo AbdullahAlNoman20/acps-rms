@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LV-1",
+  "employeeId": "E1001",
+  "leaveType": "Casual leave",
+  "from": "2026-11-26",
+  "to": "2026-11-26",
+  "days": 1,
+  "reason": "Family function",
+  "status": "Approved"
+ },
+ {
+  "id": "LV-2",
+  "employeeId": "E1004",
+  "leaveType": "Sick leave",
+  "from": "2026-11-23",
+  "to": "2026-11-25",
+  "days": 3,
+  "reason": "Fever",
+  "status": "Approved"
+ },
+ {
+  "id": "LV-3",
+  "employeeId": "E1103",
+  "leaveType": "Casual leave",
+  "from": "2026-12-01",
+  "to": "2026-12-02",
+  "days": 2,
+  "reason": "Personal",
+  "status": "Pending"
+ }
+]

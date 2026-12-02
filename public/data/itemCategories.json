@@ -1,0 +1,22 @@
+[
+ {
+  "id": "Stationery",
+  "name": "Stationery"
+ },
+ {
+  "id": "Furniture",
+  "name": "Furniture"
+ },
+ {
+  "id": "IT Equipment",
+  "name": "IT Equipment"
+ },
+ {
+  "id": "Cleaning",
+  "name": "Cleaning"
+ },
+ {
+  "id": "Lab Materials",
+  "name": "Lab Materials"
+ }
+]

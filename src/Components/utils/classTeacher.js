@@ -1,4 +1,3 @@
-// FILE: src/Components/utils/classTeacher.js  [NEW]
 import { unique } from "./format";
 
 export const sameSection = (a, b) => a.program === b.program && a.version === b.version && a.section === b.section;
@@ -26,14 +25,12 @@ export function sectionSubjectRows(data, program, version, section) {
   });
 }
 
-// Subjects of a class-teacher's section that have no teacher yet -> new batches owned by the class teacher.
+// Subjects of a class teacher's section that have no teacher yet -> new batches owned by the class teacher.
 export function missingClassBatches(data, exam) {
-  const out = new Map();
-  const batches = data.batches || [];
+  const out = new Map(); const batches = data.batches || [];
   batches.filter((b) => b.isClassTeacher === "Yes" && (exam.programs || []).includes(b.program)).forEach((ct) => {
     sectionSubjectRows(data, ct.program, ct.version, ct.section).forEach((r) => {
-      const exists = batches.some((b) => sameSection(b, ct) && b.courseCode === r.code && b.group === r.group);
-      if (exists) return;
+      if (batches.some((b) => sameSection(b, ct) && b.courseCode === r.code && b.group === r.group)) return;
       const id = `B-CT-${ct.program}-${ct.version}-${ct.section}-${r.group}-${r.code}`;
       out.set(id, { id, teacherId: ct.teacherId, program: ct.program, version: ct.version, section: ct.section, group: r.group, courseCode: r.code, isClassTeacher: "No", canEnter: "Yes", grantUntil: "" });
     });
@@ -47,7 +44,6 @@ export function classTeacherRecipients(data, programs) {
   (data.batches || []).filter((b) => b.isClassTeacher === "Yes" && (programs || []).includes(b.program)).forEach((b) => {
     byTeacher.set(b.teacherId, [...(byTeacher.get(b.teacherId) || []), `${b.program}-${b.section} (${b.version})`]);
   });
-  return (data.users || [])
-    .filter((u) => u.role === "teacher" && u.status === "Active" && byTeacher.has(u.teacherId))
+  return (data.users || []).filter((u) => u.role === "teacher" && u.status === "Active" && byTeacher.has(u.teacherId))
     .map((u) => ({ userId: u.id, sections: unique(byTeacher.get(u.teacherId)) }));
 }

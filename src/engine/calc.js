@@ -21,7 +21,10 @@ export function buildCtx(data) {
     numParams: Object.fromEntries((data.ruleParams || []).filter((p) => typeof p.value === "number").map((p) => [p.key, p.value])), // usable inside formulas
     formulas: Object.fromEntries((data.ruleFormulas || []).map((f) => [f.key, f.expr])),
     conditions: data.ruleConditions || [],
-    tables: Object.fromEntries((data.gradeTables || []).map((t) => [t.id, t.rows || []])),
+    merit: Object.fromEntries((data.meritSettings || []).map((m) => [m.program, m])), // class merit scope: by group / by shift
+    tables: Object.fromEntries((data.gradeTables || []).filter((t) => !t.programs?.length).map((t) => [t.id, t.rows || []])),
+    // class-specific grade tables: record { programs:["V"], kind:"standard"|"special"|"gpaLetters", rows } overrides the school-wide table for those classes
+    progTables: (data.gradeTables || []).filter((t) => t.programs?.length && t.kind).reduce((o, t) => { t.programs.forEach((p) => { o[p] = { ...(o[p] || {}), [t.kind]: t.rows || [] }; }); return o; }, {}),
     status: Object.fromEntries((data.statusCodes || []).map((s) => [s.code, s])),
     dists: data.markDistributions || [],
     marks: new Map((data.marks || []).map((m) => [`${m.examId}|${m.studentId}|${m.courseCode}`, m])),
@@ -32,6 +35,9 @@ export function buildCtx(data) {
 
 const F = (ctx, key, scope) => evaluate(ctx.formulas[key] || DEFAULT_FORMULAS[key], { ...ctx.numParams, ...scope }, 0);
 const dec = (ctx) => Number(ctx.params.roundDecimals ?? 2);
+
+// Grade tables for one class: class-specific tables win over the school-wide ones.
+export const tablesFor = (ctx, program) => ({ ...ctx.tables, ...(ctx.progTables?.[program] || {}) });
 
 export function pickDistribution(ctx, student) {
   return ctx.dists.find((d) => d.programs.includes(student.program) && (d.group === "General" || d.group === student.group));
@@ -66,7 +72,7 @@ function paper(ctx, student, examId, c) {
 }
 
 function buildRows(ctx, student, examId, dist, rule) {
-  const table = ctx.tables[rule === "33" ? "special" : "standard"] || [];
+  const table = tablesFor(ctx, student.program)[rule === "33" ? "special" : "standard"] || [];
   const rows = []; const joints = new Map();
   for (const { c, isFourth } of selectRows(dist, student)) {
     if (c.j) { if (!joints.has(c.j)) joints.set(c.j, []); joints.get(c.j).push({ c, isFourth }); continue; }
@@ -108,7 +114,7 @@ function finalize(ctx, student, dist, rows, rule) {
   const gpa = failedCount > 0 || incomplete ? 0 : round(F(ctx, "gpa", { sumGp, bonus, divisor, cap: ctx.params.gpaCap ?? 5 }), d);
   return {
     studentId: student.id, rows, main, fourth, failed: failed.map((r) => r.name), failedCount, bonus, divisor, gpa,
-    letter: letterFromGpa(gpa, ctx.tables.gpaLetters), result: incomplete ? "Incomplete" : failedCount ? "Fail" : "Pass",
+    letter: letterFromGpa(gpa, tablesFor(ctx, student.program).gpaLetters), result: incomplete ? "Incomplete" : failedCount ? "Fail" : "Pass",
     totalMarks: round(eff.reduce((s, r) => s + r.on100, 0), d), rule, special: rule === "33",
   };
 }
@@ -116,7 +122,7 @@ function finalize(ctx, student, dist, rows, rule) {
 export function computeExam(ctx, student, examId, opts = {}) {
   const dist = pickDistribution(ctx, student);
   if (!dist) return null;
-  const rule = opts.forceRule || (student.passRule === "33" ? "33" : "45");
+  const rule = opts.forceRule || (student.passRule === "33" || ctx.exams?.find((e) => e.id === examId)?.process?.passRule === "33" ? "33" : "45"); // exam-wide 33 rule: Process Result dialog
   const res = finalize(ctx, student, dist, buildRows(ctx, student, examId, dist, rule), rule);
   if (rule === "33" && !opts.forceRule) {
     const std = computeExam(ctx, student, examId, { forceRule: "45" });
@@ -150,7 +156,7 @@ export function computeAggregate(ctx, student, mode = "staff") {
   const avail = availableExams(ctx, student, mode);
   if (!avail.length) return null;
   const rule = student.passRule === "33" ? "33" : "45";
-  const table = ctx.tables[rule === "33" ? "special" : "standard"] || [];
+  const table = tablesFor(ctx, student.program)[rule === "33" ? "special" : "standard"] || [];
   const perExam = {}; avail.forEach((e) => { perExam[e.key] = computeExam(ctx, student, e.inst.id); });
   const totalW = avail.reduce((s, e) => s + Number(e.weight), 0) || 1;
   const first = perExam[avail[0].key];
@@ -181,15 +187,6 @@ export function promotionOf(ctx, student, agg) {
   return { decision: o.decision || "Promoted", flags: o.flags };
 }
 
-export function sscEligibility(ctx, student) {
-  const ft = ctx.exams.find((e) => e.key === "finaltest");
-  const res = ft ? computeExam(ctx, student, ft.id) : null;
-  const agg = computeAggregate(ctx, student, "staff");
-  const facts = { finalTestPassed: res && res.result === "Pass" ? 1 : 0, attendancePercent: agg ? agg.attendance : 100, gpa: res ? res.gpa : 0, program: student.program };
-  const o = evaluateConditions(ctx.conditions, "ssc", facts);
-  return { eligibility: o.eligibility || "Eligible", finalTest: res };
-}
-
 // ---------- merit ----------
 function tieValue(r, names) {
   return names.map((n) => r.rows.find((x) => x.name.toLowerCase().startsWith(n.toLowerCase()))?.on100 || 0);
@@ -203,7 +200,7 @@ export function assignPositions(items, ctx) {
     for (let i = 0; i < ta.length; i++) if (tb[i] !== ta[i]) return tb[i] - ta[i];
     return 0;
   };
-  const scopes = { section: (s) => `${s.program}|${s.version}|${s.section}`, klass: (s) => `${s.program}|${s.version}`, group: (s) => `${s.program}|${s.group}` };
+  const scopes = { section: (s) => `${s.program}|${s.version}|${s.section}`, klass: (s) => { const m = ctx.merit?.[s.program]; return `${s.program}|${s.version}${m?.byGroup === "Yes" ? `|${s.group}` : ""}${m?.byShift === "Yes" ? `|${s.shift || ""}` : ""}`; }, group: (s) => `${s.program}|${s.group}` };
   items.forEach((it) => { it.pos = {}; });
   Object.entries(scopes).forEach(([name, keyOf]) => {
     const groups = new Map();

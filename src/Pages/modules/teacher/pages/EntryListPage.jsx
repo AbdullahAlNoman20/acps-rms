@@ -23,7 +23,7 @@ export default function EntryListPage() {
   const exam = exams.find((e) => e.id === (examId || exams.find((x) => x.status === "entry_open")?.id || exams[exams.length - 1]?.id));
   const open = exam?.status === "entry_open";
   const canOpen = (b) => open || (b.grantUntil && b.grantUntil >= new Date().toISOString().slice(0, 10) && exam?.status !== "published");
-  const mine = data.batches.filter((b) => canWorkOnBatch(data.batches, user.teacherId, b) && b.courseCode !== "*" && exam?.programs.includes(b.program));
+  const mine = data.batches.filter((b) => (["it_head", "it_admin"].includes(user.role) || canWorkOnBatch(data.batches, user.teacherId, b)) && b.courseCode !== "*" && exam?.programs.includes(b.program));
   const cn = (c) => data.courses.find((x) => x.code === c)?.name || c;
   const rows = mine.map((b) => ({ id: b.id, b, cls: `Class ${b.program}-${b.section} (${b.version}${b.group !== "All" ? `, ${b.group}` : ""})`, subject: cn(b.courseCode), status: !canOpen(b) ? "locked" : data.submissions.find((s) => s.id === `${exam.id}|${b.id}`)?.status || "not_started" }));
   return (

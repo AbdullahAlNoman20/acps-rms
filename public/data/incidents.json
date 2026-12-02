@@ -1,0 +1,26 @@
+[
+ {
+  "id": "IN-1",
+  "date": "2026-11-12",
+  "type": "Medical",
+  "description": "A student felt dizzy in the assembly and was taken to the medical room.",
+  "reportedBy": "Class teacher",
+  "status": "Closed"
+ },
+ {
+  "id": "IN-2",
+  "date": "2026-11-18",
+  "type": "Property",
+  "description": "Broken window glass in Room 104.",
+  "reportedBy": "Support staff",
+  "status": "Open"
+ },
+ {
+  "id": "IN-3",
+  "date": "2026-11-20",
+  "type": "Safety",
+  "description": "Fire drill held. Evacuation completed in 4 minutes.",
+  "reportedBy": "Security officer",
+  "status": "Closed"
+ }
+]

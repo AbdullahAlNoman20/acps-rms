@@ -6,8 +6,8 @@ const HOME = it("home", "dashboard");
 export const NAV = {
   itHead: [
     { group: null, items: [HOME] },
-    { group: "Exams", items: [it("examJourney", "exams", "results.view"), it("resultBoard", "results", "results.view"), it("reportShelf", "reports", "reports.view"), it("sscPathway", "ssc", "board.manage"), it("promotionDesk", "year-end", "yearend.prepare")] },
-    { group: "School", items: [it("classExplorer", "classes", "results.view"), it("studentBook", "data/students", "students.manage"), it("teacherDesk", "teachers", "users.manage"), it("teacherPlanner", "planner", "batches.manage"), it("classRoutine", "routine", "results.view")] },
+    { group: "Exams", items: [it("examJourney", "exams", "results.view"), it("resultBoard", "results", "results.view"), it("reportShelf", "reports", "reports.view"), it("promotionDesk", "year-end", "yearend.prepare")] },
+    { group: "School", items: [it("classExplorer", "classes", "results.view"), it("studentBook", "data/students", "students.manage"), it("teacherDesk", "teachers", "users.manage"), it("teacherPlanner", "planner", "batches.manage")] },
     { group: "Manage", items: [it("approvals", "approvals", "extension.recommend"), it("setupCenter", "setup", "setup.manage"), it("customizeCenter", "customize", "customize.manage"), it("easyImport", "students/import", "students.manage")] },
     { group: "Help", items: [it("helpDesk", "support"), it("howTo", "guide"), it("futurePlan", "future", "customize.manage")] },
     { group: "System", items: [it("changeTrail", "audit", "audit.view"), it("safeBox", "settings")] },
@@ -20,14 +20,14 @@ export const NAV = {
   ],
   authority: [
     { group: null, items: [HOME] },
-    { group: "Exams", items: [it("examJourney", "exams", "results.view"), it("resultBoard", "results", "results.view"), it("reportShelf", "reports", "reports.view"), it("sscPathway", "ssc", "board.manage")] },
+    { group: "Exams", items: [it("examJourney", "exams", "results.view"), it("resultBoard", "results", "results.view"), it("reportShelf", "reports", "reports.view")] },
     { group: "School", items: [it("classExplorer", "classes", "results.view"), it("parentConnect", "sms", "sms.send")] },
     { group: "Decide", items: [it("approvals", "approvals"), it("promotionDesk", "year-end", "yearend.approve")] },
     { group: "Help", items: [it("helpDesk", "support"), it("howTo", "guide"), it("changeTrail", "audit", "audit.view"), it("safeBox", "settings", null, "My Profile")] },
   ],
   student: [
     { group: null, items: [HOME] },
-    { group: "Me", items: [it("myResults", "results"), it("sscPathway", "ssc", null, "SSC Result"), it("callSchool", "contact")] },
+    { group: "Me", items: [it("myResults", "results"), it("callSchool", "contact")] },
     { group: "Help", items: [it("helpDesk", "support"), it("howTo", "guide"), it("safeBox", "settings", null, "My Profile")] },
   ],
 };

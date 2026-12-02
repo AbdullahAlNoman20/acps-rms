@@ -1,0 +1,26 @@
+[
+ {
+  "id": "RM-1",
+  "studentId": "260004",
+  "headName": "Tuition fee",
+  "percent": 50,
+  "reason": "Approved by Principal",
+  "validTill": "2026-12-31"
+ },
+ {
+  "id": "RM-2",
+  "studentId": "260041",
+  "headName": "Tuition fee",
+  "percent": 30,
+  "reason": "Approved by Principal",
+  "validTill": "2026-12-31"
+ },
+ {
+  "id": "RM-3",
+  "studentId": "260081",
+  "headName": "Exam fee",
+  "percent": 100,
+  "reason": "Approved by Principal",
+  "validTill": "2026-12-31"
+ }
+]

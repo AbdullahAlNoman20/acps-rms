@@ -52,7 +52,7 @@ export default function ResultsPage() {
     <>
       <PageHeader title={isTeacher ? "My class results" : "Results"} note={isTeacher ? "You can see published results of the section where you are class teacher." : "Choose an exam, a class and see every student's result. Choose 'Aggregate' to see all exams of the year together. Press Transcript to open or print one student's result."}
         actions={<>
-          {user.role === "it_head" && flat.length > 0 && <Button variant="secondary" icon={FiPrinter} to={`${base}/results/print?${new URLSearchParams({ scope, program, version: f.version, section: f.section, group: f.group }).toString()}`}>Print all</Button>}
+          {["it_head", "it_admin"].includes(user.role) && flat.length > 0 && <Button variant="secondary" icon={FiPrinter} to={`${base}/results/print?${new URLSearchParams({ scope, program, version: f.version || "", section: f.section || "", group: f.group || "" }).toString()}`}>Print all</Button>}
           <Button variant="secondary" icon={FiDownload} onClick={() => exportRows(`results-${scope}-${program}`, flat)}>Export Excel</Button>
         </>} />
       {isTeacher && mine.length === 0 && <NoteBox tone="warning" className="mb-4" title="No class assigned">You are not a class teacher of any section yet. Ask the IT Head to assign you in Teacher batches.</NoteBox>}

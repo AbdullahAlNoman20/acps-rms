@@ -448,20 +448,5 @@
    "student": false,
    "parent": false
   }
- },
- {
-  "id": "board.manage",
-  "key": "board.manage",
-  "label": "SSC board results",
-  "roles": {
-   "it_head": true,
-   "it_admin": false,
-   "exam_authority": true,
-   "principal": false,
-   "vice_principal": false,
-   "teacher": false,
-   "student": false,
-   "parent": false
-  }
  }
 ]

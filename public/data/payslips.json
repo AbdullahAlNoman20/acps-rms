@@ -1,0 +1,167 @@
+[
+ {
+  "id": "PS-2026-10-E1001",
+  "month": "2026-10",
+  "employeeId": "E1001",
+  "basic": 26000,
+  "allowances": 15500,
+  "deductions": 1300,
+  "absentDeduction": 0,
+  "net": 40200,
+  "status": "Paid"
+ },
+ {
+  "id": "PS-2026-10-E1002",
+  "month": "2026-10",
+  "employeeId": "E1002",
+  "basic": 28500,
+  "allowances": 16750,
+  "deductions": 1425,
+  "absentDeduction": 0,
+  "net": 43825,
+  "status": "Paid"
+ },
+ {
+  "id": "PS-2026-10-E1003",
+  "month": "2026-10",
+  "employeeId": "E1003",
+  "basic": 31000,
+  "allowances": 18000,
+  "deductions": 2050,
+  "absentDeduction": 0,
+  "net": 46950,
+  "status": "Paid"
+ },
+ {
+  "id": "PS-2026-10-E1004",
+  "month": "2026-10",
+  "employeeId": "E1004",
+  "basic": 33500,
+  "allowances": 19250,
+  "deductions": 2175,
+  "absentDeduction": 0,
+  "net": 50575,
+  "status": "Paid"
+ },
+ {
+  "id": "PS-2026-10-E1005",
+  "month": "2026-10",
+  "employeeId": "E1005",
+  "basic": 36000,
+  "allowances": 20500,
+  "deductions": 2300,
+  "absentDeduction": 0,
+  "net": 54200,
+  "status": "Paid"
+ },
+ {
+  "id": "PS-2026-10-E1006",
+  "month": "2026-10",
+  "employeeId": "E1006",
+  "basic": 38500,
+  "allowances": 21750,
+  "deductions": 2425,
+  "absentDeduction": 0,
+  "net": 57825,
+  "status": "Paid"
+ },
+ {
+  "id": "PS-2026-10-E1007",
+  "month": "2026-10",
+  "employeeId": "E1007",
+  "basic": 41000,
+  "allowances": 23000,
+  "deductions": 2550,
+  "absentDeduction": 0,
+  "net": 61450,
+  "status": "Paid"
+ },
+ {
+  "id": "PS-2026-10-E1008",
+  "month": "2026-10",
+  "employeeId": "E1008",
+  "basic": 43500,
+  "allowances": 24250,
+  "deductions": 2675,
+  "absentDeduction": 0,
+  "net": 65075,
+  "status": "Paid"
+ },
+ {
+  "id": "PS-2026-10-E1101",
+  "month": "2026-10",
+  "employeeId": "E1101",
+  "basic": 28000,
+  "allowances": 16500,
+  "deductions": 1400,
+  "absentDeduction": 0,
+  "net": 43100,
+  "status": "Paid"
+ },
+ {
+  "id": "PS-2026-10-E1102",
+  "month": "2026-10",
+  "employeeId": "E1102",
+  "basic": 15000,
+  "allowances": 10000,
+  "deductions": 750,
+  "absentDeduction": 0,
+  "net": 24250,
+  "status": "Paid"
+ },
+ {
+  "id": "PS-2026-10-E1103",
+  "month": "2026-10",
+  "employeeId": "E1103",
+  "basic": 24000,
+  "allowances": 14500,
+  "deductions": 1200,
+  "absentDeduction": 0,
+  "net": 37300,
+  "status": "Paid"
+ },
+ {
+  "id": "PS-2026-10-E1104",
+  "month": "2026-10",
+  "employeeId": "E1104",
+  "basic": 30000,
+  "allowances": 17500,
+  "deductions": 1500,
+  "absentDeduction": 0,
+  "net": 46000,
+  "status": "Paid"
+ },
+ {
+  "id": "PS-2026-10-E1105",
+  "month": "2026-10",
+  "employeeId": "E1105",
+  "basic": 16000,
+  "allowances": 10500,
+  "deductions": 800,
+  "absentDeduction": 0,
+  "net": 25700,
+  "status": "Paid"
+ },
+ {
+  "id": "PS-2026-10-E1106",
+  "month": "2026-10",
+  "employeeId": "E1106",
+  "basic": 12000,
+  "allowances": 8500,
+  "deductions": 600,
+  "absentDeduction": 0,
+  "net": 19900,
+  "status": "Paid"
+ },
+ {
+  "id": "PS-2026-10-E1107",
+  "month": "2026-10",
+  "employeeId": "E1107",
+  "basic": 15000,
+  "allowances": 10000,
+  "deductions": 750,
+  "absentDeduction": 0,
+  "net": 24250,
+  "status": "Paid"
+ }
+]

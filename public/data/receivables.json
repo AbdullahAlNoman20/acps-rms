@@ -1,0 +1,402 @@
+[
+ {
+  "id": "RC-260001-2026-11",
+  "studentId": "260001",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 1800,
+  "status": "Paid"
+ },
+ {
+  "id": "RC-260002-2026-11",
+  "studentId": "260002",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 900,
+  "status": "Partial"
+ },
+ {
+  "id": "RC-260003-2026-11",
+  "studentId": "260003",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 0,
+  "status": "Due"
+ },
+ {
+  "id": "RC-260004-2026-11",
+  "studentId": "260004",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 1800,
+  "status": "Paid"
+ },
+ {
+  "id": "RC-260005-2026-11",
+  "studentId": "260005",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 900,
+  "status": "Partial"
+ },
+ {
+  "id": "RC-260006-2026-11",
+  "studentId": "260006",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 0,
+  "status": "Due"
+ },
+ {
+  "id": "RC-260007-2026-11",
+  "studentId": "260007",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 1800,
+  "status": "Paid"
+ },
+ {
+  "id": "RC-260008-2026-11",
+  "studentId": "260008",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 900,
+  "status": "Partial"
+ },
+ {
+  "id": "RC-260009-2026-11",
+  "studentId": "260009",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 0,
+  "status": "Due"
+ },
+ {
+  "id": "RC-260010-2026-11",
+  "studentId": "260010",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 1800,
+  "status": "Paid"
+ },
+ {
+  "id": "RC-260011-2026-11",
+  "studentId": "260011",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 900,
+  "status": "Partial"
+ },
+ {
+  "id": "RC-260012-2026-11",
+  "studentId": "260012",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 0,
+  "status": "Due"
+ },
+ {
+  "id": "RC-260013-2026-11",
+  "studentId": "260013",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 1800,
+  "status": "Paid"
+ },
+ {
+  "id": "RC-260014-2026-11",
+  "studentId": "260014",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 900,
+  "status": "Partial"
+ },
+ {
+  "id": "RC-260015-2026-11",
+  "studentId": "260015",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 0,
+  "status": "Due"
+ },
+ {
+  "id": "RC-260016-2026-11",
+  "studentId": "260016",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 1800,
+  "status": "Paid"
+ },
+ {
+  "id": "RC-260017-2026-11",
+  "studentId": "260017",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 900,
+  "status": "Partial"
+ },
+ {
+  "id": "RC-260018-2026-11",
+  "studentId": "260018",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 0,
+  "status": "Due"
+ },
+ {
+  "id": "RC-260019-2026-11",
+  "studentId": "260019",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 1800,
+  "status": "Paid"
+ },
+ {
+  "id": "RC-260020-2026-11",
+  "studentId": "260020",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 900,
+  "status": "Partial"
+ },
+ {
+  "id": "RC-260021-2026-11",
+  "studentId": "260021",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 0,
+  "status": "Due"
+ },
+ {
+  "id": "RC-260022-2026-11",
+  "studentId": "260022",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 1800,
+  "status": "Paid"
+ },
+ {
+  "id": "RC-260023-2026-11",
+  "studentId": "260023",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 900,
+  "status": "Partial"
+ },
+ {
+  "id": "RC-260024-2026-11",
+  "studentId": "260024",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 0,
+  "status": "Due"
+ },
+ {
+  "id": "RC-260025-2026-11",
+  "studentId": "260025",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 1800,
+  "status": "Paid"
+ },
+ {
+  "id": "RC-260026-2026-11",
+  "studentId": "260026",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 900,
+  "status": "Partial"
+ },
+ {
+  "id": "RC-260027-2026-11",
+  "studentId": "260027",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 0,
+  "status": "Due"
+ },
+ {
+  "id": "RC-260028-2026-11",
+  "studentId": "260028",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 1800,
+  "status": "Paid"
+ },
+ {
+  "id": "RC-260029-2026-11",
+  "studentId": "260029",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 900,
+  "status": "Partial"
+ },
+ {
+  "id": "RC-260030-2026-11",
+  "studentId": "260030",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 0,
+  "status": "Due"
+ },
+ {
+  "id": "RC-260031-2026-11",
+  "studentId": "260031",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 1800,
+  "status": "Paid"
+ },
+ {
+  "id": "RC-260032-2026-11",
+  "studentId": "260032",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 900,
+  "status": "Partial"
+ },
+ {
+  "id": "RC-260033-2026-11",
+  "studentId": "260033",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 0,
+  "status": "Due"
+ },
+ {
+  "id": "RC-260034-2026-11",
+  "studentId": "260034",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 1800,
+  "status": "Paid"
+ },
+ {
+  "id": "RC-260035-2026-11",
+  "studentId": "260035",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 900,
+  "status": "Partial"
+ },
+ {
+  "id": "RC-260036-2026-11",
+  "studentId": "260036",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 0,
+  "status": "Due"
+ },
+ {
+  "id": "RC-260037-2026-11",
+  "studentId": "260037",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 1800,
+  "status": "Paid"
+ },
+ {
+  "id": "RC-260038-2026-11",
+  "studentId": "260038",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 900,
+  "status": "Partial"
+ },
+ {
+  "id": "RC-260039-2026-11",
+  "studentId": "260039",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 0,
+  "status": "Due"
+ },
+ {
+  "id": "RC-260040-2026-11",
+  "studentId": "260040",
+  "headName": "Tuition fee",
+  "month": "2026-11",
+  "amount": 1800,
+  "dueDate": "2026-11-10",
+  "paid": 1800,
+  "status": "Paid"
+ }
+]

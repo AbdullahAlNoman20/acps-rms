@@ -21,7 +21,7 @@ export const dataStore = {
       const raw = localStorage.getItem(key(name));
       if (raw) { try { const v = JSON.parse(raw); mem.set(name, v); return v; } catch { /* fall through to seed */ } }
       const res = await fetch(`${SEED_BASE}/${name}.json`);
-      const v = res.ok ? await res.json() : [];
+      let v = []; if (res.ok) { try { v = await res.json(); } catch { v = []; } } // a missing file must never crash the app
       this.save(name, v, true);
       return v;
     })();

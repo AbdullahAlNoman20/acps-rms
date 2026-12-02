@@ -191,7 +191,7 @@ for (const prog of PROGRAMS) for (const version of VERSIONS) for (const section 
   students.push({
     id: String(sid++), roll: r, name: `Md. ${fn} ${sn}`.replace("Md. ", female ? "Mst. " : "Md. "), nameBn: `${female ? "মোছা." : "মো."} ${fnb} ${snb}`,
     program: prog, version, group, section, shift: section === "A" ? "Morning" : "Day", session: "2026", gender: female ? "Female" : "Male", religion: religionOf(),
-    dob: dobFor(prog), father: `Md. ${fa} ${sn}`, mother: `Mst. ${mo} Begum`, guardianMobile: `01700-${String(100000 + students.length).slice(1)}`,
+    dob: dobFor(prog), father: `Md. ${fa} ${sn}`, mother: `Mst. ${mo} Begum`, guardianMobile: `01700-${String(1000000 + students.length).slice(1)}`,
     address: `House ${1 + Math.floor(rnd() * 60)}, Road ${1 + Math.floor(rnd() * 12)}, Dhaka Cantonment, Dhaka-1206`,
     fourthSubject: fourth, passRule: "45", passRuleReason: "", status: "Active", custom: { cf_blood: pick(BLOOD), cf_scholarship: rnd() < 0.1 ? "Yes" : "No" },
     _ability: rnd() < 0.08 ? 0.36 + rnd() * 0.1 : 0.58 + rnd() * 0.38,

@@ -1,4 +1,4 @@
-// IF-THEN rules edited by the IT Head (Rules page). Scopes: result | promotion | ssc.
+// IF-THEN rules edited by the IT Head (Rules page). Scopes: result | promotion.
 export const CONDITION_FIELDS = [
   { value: "gpa", label: "GPA" }, { value: "failedCount", label: "Number of failed subjects" },
   { value: "attendancePercent", label: "Attendance percent" }, { value: "program", label: "Class" },
@@ -7,7 +7,7 @@ export const CONDITION_FIELDS = [
 ];
 export const CONDITION_OPS = ["=", "!=", ">", ">=", "<", "<="];
 export const CONDITION_ACTIONS = [
-  { value: "decision", label: "Set promotion decision" }, { value: "eligibility", label: "Set SSC eligibility" }, { value: "flag", label: "Show a flag on the report" },
+  { value: "decision", label: "Set promotion decision" }, { value: "flag", label: "Show a flag on the report" },
 ];
 
 function compare(a, op, b) {

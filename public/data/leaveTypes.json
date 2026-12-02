@@ -1,0 +1,22 @@
+[
+ {
+  "id": "Casual leave",
+  "name": "Casual leave",
+  "days": 10
+ },
+ {
+  "id": "Sick leave",
+  "name": "Sick leave",
+  "days": 14
+ },
+ {
+  "id": "Earned leave",
+  "name": "Earned leave",
+  "days": 30
+ },
+ {
+  "id": "Maternity leave",
+  "name": "Maternity leave",
+  "days": 112
+ }
+]

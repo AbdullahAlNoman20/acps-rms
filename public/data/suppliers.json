@@ -1,0 +1,26 @@
+[
+ {
+  "id": "SP-1",
+  "name": "Dhaka Stationers",
+  "phone": "01711-111222",
+  "address": "Mirpur"
+ },
+ {
+  "id": "SP-2",
+  "name": "Star Furniture",
+  "phone": "01811-222333",
+  "address": "Banani"
+ },
+ {
+  "id": "SP-3",
+  "name": "Tech Zone",
+  "phone": "01911-333444",
+  "address": "Elephant Road"
+ },
+ {
+  "id": "SP-4",
+  "name": "Clean Care",
+  "phone": "01511-444555",
+  "address": "Mohakhali"
+ }
+]

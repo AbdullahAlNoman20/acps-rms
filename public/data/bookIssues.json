@@ -1,0 +1,74 @@
+[
+ {
+  "id": "BI-1",
+  "bookId": "BK-1",
+  "memberType": "Student",
+  "memberId": "260011",
+  "memberName": "Mst. Tasnim Rahman",
+  "issueDate": "2026-11-01",
+  "dueDate": "2026-11-15",
+  "returnDate": "",
+  "fine": 0,
+  "status": "Issued"
+ },
+ {
+  "id": "BI-2",
+  "bookId": "BK-6",
+  "memberType": "Student",
+  "memberId": "260061",
+  "memberName": "Mst. Mim Islam",
+  "issueDate": "2026-11-10",
+  "dueDate": "2026-11-24",
+  "returnDate": "",
+  "fine": 0,
+  "status": "Issued"
+ },
+ {
+  "id": "BI-3",
+  "bookId": "BK-11",
+  "memberType": "Student",
+  "memberId": "260091",
+  "memberName": "Mst. Maliha Chowdhury",
+  "issueDate": "2026-11-12",
+  "dueDate": "2026-11-26",
+  "returnDate": "",
+  "fine": 0,
+  "status": "Issued"
+ },
+ {
+  "id": "BI-4",
+  "bookId": "BK-5",
+  "memberType": "Teacher",
+  "memberId": "T01",
+  "memberName": "Md. Abdul Karim",
+  "issueDate": "2026-11-05",
+  "dueDate": "2026-11-19",
+  "returnDate": "",
+  "fine": 0,
+  "status": "Issued"
+ },
+ {
+  "id": "BI-5",
+  "bookId": "BK-2",
+  "memberType": "Student",
+  "memberId": "260021",
+  "memberName": "Mst. Tasnim Ahmed",
+  "issueDate": "2026-10-20",
+  "dueDate": "2026-11-03",
+  "returnDate": "2026-11-02",
+  "fine": 0,
+  "status": "Returned"
+ },
+ {
+  "id": "BI-6",
+  "bookId": "BK-9",
+  "memberType": "Student",
+  "memberId": "260031",
+  "memberName": "Md. Zubayer Mia",
+  "issueDate": "2026-10-22",
+  "dueDate": "2026-11-05",
+  "returnDate": "2026-11-09",
+  "fine": 8,
+  "status": "Returned"
+ }
+]

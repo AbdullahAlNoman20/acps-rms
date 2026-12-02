@@ -1,0 +1,152 @@
+[
+ {
+  "id": "SS-E1001",
+  "employeeId": "E1001",
+  "basic": 26000,
+  "houseRentPct": 50,
+  "medical": 1500,
+  "conveyance": 1000,
+  "pfPct": 5,
+  "taxMonthly": 0
+ },
+ {
+  "id": "SS-E1002",
+  "employeeId": "E1002",
+  "basic": 28500,
+  "houseRentPct": 50,
+  "medical": 1500,
+  "conveyance": 1000,
+  "pfPct": 5,
+  "taxMonthly": 0
+ },
+ {
+  "id": "SS-E1003",
+  "employeeId": "E1003",
+  "basic": 31000,
+  "houseRentPct": 50,
+  "medical": 1500,
+  "conveyance": 1000,
+  "pfPct": 5,
+  "taxMonthly": 500
+ },
+ {
+  "id": "SS-E1004",
+  "employeeId": "E1004",
+  "basic": 33500,
+  "houseRentPct": 50,
+  "medical": 1500,
+  "conveyance": 1000,
+  "pfPct": 5,
+  "taxMonthly": 500
+ },
+ {
+  "id": "SS-E1005",
+  "employeeId": "E1005",
+  "basic": 36000,
+  "houseRentPct": 50,
+  "medical": 1500,
+  "conveyance": 1000,
+  "pfPct": 5,
+  "taxMonthly": 500
+ },
+ {
+  "id": "SS-E1006",
+  "employeeId": "E1006",
+  "basic": 38500,
+  "houseRentPct": 50,
+  "medical": 1500,
+  "conveyance": 1000,
+  "pfPct": 5,
+  "taxMonthly": 500
+ },
+ {
+  "id": "SS-E1007",
+  "employeeId": "E1007",
+  "basic": 41000,
+  "houseRentPct": 50,
+  "medical": 1500,
+  "conveyance": 1000,
+  "pfPct": 5,
+  "taxMonthly": 500
+ },
+ {
+  "id": "SS-E1008",
+  "employeeId": "E1008",
+  "basic": 43500,
+  "houseRentPct": 50,
+  "medical": 1500,
+  "conveyance": 1000,
+  "pfPct": 5,
+  "taxMonthly": 500
+ },
+ {
+  "id": "SS-E1101",
+  "employeeId": "E1101",
+  "basic": 28000,
+  "houseRentPct": 50,
+  "medical": 1500,
+  "conveyance": 1000,
+  "pfPct": 5,
+  "taxMonthly": 0
+ },
+ {
+  "id": "SS-E1102",
+  "employeeId": "E1102",
+  "basic": 15000,
+  "houseRentPct": 50,
+  "medical": 1500,
+  "conveyance": 1000,
+  "pfPct": 5,
+  "taxMonthly": 0
+ },
+ {
+  "id": "SS-E1103",
+  "employeeId": "E1103",
+  "basic": 24000,
+  "houseRentPct": 50,
+  "medical": 1500,
+  "conveyance": 1000,
+  "pfPct": 5,
+  "taxMonthly": 0
+ },
+ {
+  "id": "SS-E1104",
+  "employeeId": "E1104",
+  "basic": 30000,
+  "houseRentPct": 50,
+  "medical": 1500,
+  "conveyance": 1000,
+  "pfPct": 5,
+  "taxMonthly": 0
+ },
+ {
+  "id": "SS-E1105",
+  "employeeId": "E1105",
+  "basic": 16000,
+  "houseRentPct": 50,
+  "medical": 1500,
+  "conveyance": 1000,
+  "pfPct": 5,
+  "taxMonthly": 0
+ },
+ {
+  "id": "SS-E1106",
+  "employeeId": "E1106",
+  "basic": 12000,
+  "houseRentPct": 50,
+  "medical": 1500,
+  "conveyance": 1000,
+  "pfPct": 5,
+  "taxMonthly": 0
+ },
+ {
+  "id": "SS-E1107",
+  "employeeId": "E1107",
+  "basic": 15000,
+  "houseRentPct": 50,
+  "medical": 1500,
+  "conveyance": 1000,
+  "pfPct": 5,
+  "taxMonthly": 0
+ }
+]

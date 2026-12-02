@@ -1,0 +1,74 @@
+[
+ {
+  "id": "RM101",
+  "name": "Room 101",
+  "building": "Main building",
+  "capacity": 40
+ },
+ {
+  "id": "RM102",
+  "name": "Room 102",
+  "building": "Main building",
+  "capacity": 40
+ },
+ {
+  "id": "RM103",
+  "name": "Room 103",
+  "building": "Main building",
+  "capacity": 40
+ },
+ {
+  "id": "RM104",
+  "name": "Room 104",
+  "building": "Main building",
+  "capacity": 40
+ },
+ {
+  "id": "RM105",
+  "name": "Room 105",
+  "building": "Main building",
+  "capacity": 40
+ },
+ {
+  "id": "RM106",
+  "name": "Room 106",
+  "building": "Main building",
+  "capacity": 40
+ },
+ {
+  "id": "RM107",
+  "name": "Room 107",
+  "building": "New building",
+  "capacity": 40
+ },
+ {
+  "id": "RM108",
+  "name": "Room 108",
+  "building": "New building",
+  "capacity": 40
+ },
+ {
+  "id": "RM109",
+  "name": "Room 109",
+  "building": "New building",
+  "capacity": 40
+ },
+ {
+  "id": "RM110",
+  "name": "Room 110",
+  "building": "New building",
+  "capacity": 40
+ },
+ {
+  "id": "RM111",
+  "name": "Room 111",
+  "building": "New building",
+  "capacity": 40
+ },
+ {
+  "id": "RM112",
+  "name": "Room 112",
+  "building": "New building",
+  "capacity": 40
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "id": "SCH-1",
+  "studentId": "260004",
+  "type": "Merit",
+  "percent": 50,
+  "session": "2026",
+  "status": "Active",
+  "note": ""
+ },
+ {
+  "id": "SCH-2",
+  "studentId": "260041",
+  "type": "Need based",
+  "percent": 30,
+  "session": "2026",
+  "status": "Active",
+  "note": ""
+ },
+ {
+  "id": "SCH-3",
+  "studentId": "260081",
+  "type": "Sibling",
+  "percent": 20,
+  "session": "2026",
+  "status": "Active",
+  "note": ""
+ },
+ {
+  "id": "SCH-4",
+  "studentId": "260121",
+  "type": "Freedom fighter quota",
+  "percent": 25,
+  "session": "2026",
+  "status": "Active",
+  "note": ""
+ }
+]

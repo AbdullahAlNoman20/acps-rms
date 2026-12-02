@@ -16,6 +16,14 @@ import NoteBox from "../../Components/Shared/NoteBox";
 import Loader from "../../Components/Shared/Loader";
 import { FieldBlock } from "../../Components/Shared/FormFields";
 
+const IMAGE_FIELDS = [["logo", "School logo"], ["principalSign", "Principal's signature"], ["vpSign", "Vice Principal's signature"], ["classTeacherSign", "Class teacher signature (common)"]];
+// read an image as a small data URL (max 150 KB so the browser storage does not fill up)
+const readImage = (file) => new Promise((ok, bad) => {
+  if (!file) return bad(new Error("No file"));
+  if (!/^image\/(png|jpeg|webp)$/.test(file.type)) return bad(new Error("Use a PNG, JPG or WebP image."));
+  if (file.size > 150 * 1024) return bad(new Error("The image must be smaller than 150 KB."));
+  const r = new FileReader(); r.onload = () => ok(String(r.result)); r.onerror = () => bad(new Error("Could not read the file.")); r.readAsDataURL(file);
+});
 const SCHOOL_FIELDS = [["schoolName", "School name"], ["schoolNameBn", "School name (Bangla)"], ["address", "Address"], ["phone", "Phone"], ["officePhone", "Office phone (used for Call button)"], ["website", "Website"], ["email", "Email"], ["principalName", "Principal's name"], ["currentSession", "Current session"], ["smsGateway", "SMS gateway note"]];
 
 export default function SettingsPage() {
@@ -43,7 +51,7 @@ export default function SettingsPage() {
   }
   return (
     <>
-      <PageHeader title="Settings" note="Change your password here. The IT Head can also change school information and keep a backup of all data." />
+      <PageHeader title="Settings and School Profile" note="Change your password here. The IT Head can also change school information and keep a backup of all data." />
       <Card title="My profile" className="mb-4">
         <dl className="grid gap-2 text-sm sm:grid-cols-3"><div><dt className="text-xs text-ink-500">Name</dt><dd className="font-semibold">{user.name}</dd></div><div><dt className="text-xs text-ink-500">Email</dt><dd className="font-semibold">{user.email}</dd></div><div><dt className="text-xs text-ink-500">Role</dt><dd className="font-semibold">{ROLE_LABELS[user.role]}</dd></div></dl>
       </Card>
@@ -59,6 +67,12 @@ export default function SettingsPage() {
         <>
           <Card title="School information" subtitle="Printed on transcripts and used by the Call button" className="mb-4">
             <div className="grid gap-4 sm:grid-cols-2">{SCHOOL_FIELDS.map(([k, l]) => <FieldBlock key={k} field={{ label: l }}><input className={ui.input} value={s[k] || ""} onChange={(e) => setSchool({ ...s, [k]: e.target.value })} /></FieldBlock>)}</div>
+            <p className="mb-2 mt-5 text-sm font-semibold text-ink-800">Logo and signatures (printed on transcripts, certificates and cards)</p>
+            <div className="grid gap-4 sm:grid-cols-2">{IMAGE_FIELDS.map(([k, l]) => (
+              <div key={k} className="rounded-lg border border-ink-100 p-3"><p className="text-xs font-semibold text-ink-600">{l}</p>
+                <div className="mt-2 flex items-center gap-3">{s[k] ? <img src={s[k]} alt="" className="h-14 max-w-[8rem] rounded border border-ink-100 bg-white object-contain" /> : <span className="flex h-14 w-24 items-center justify-center rounded border border-dashed border-ink-200 text-[11px] text-ink-400">None</span>}
+                  <label className="cursor-pointer text-xs font-semibold text-brand-700 hover:underline">Choose image<input type="file" accept="image/png,image/jpeg,image/webp" className="hidden" onChange={async (e) => { const file = e.target.files?.[0]; e.target.value = ""; try { setSchool({ ...s, [k]: await readImage(file) }); } catch (err) { toast.push(err.message, "error"); } }} /></label>
+                  {s[k] && <button type="button" className="text-xs text-crimson-600" onClick={() => setSchool({ ...s, [k]: "" })}>Remove</button>}</div></div>))}</div>
             <Button className="mt-4" icon={FiSave} onClick={saveSchool}>Save school information</Button>
           </Card>
           <Card title="Backup and demo data">

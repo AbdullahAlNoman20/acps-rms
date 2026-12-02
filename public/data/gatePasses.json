@@ -1,0 +1,32 @@
+[
+ {
+  "id": "GP-1",
+  "date": "2026-11-24",
+  "personType": "Student",
+  "personName": "260015 - Mst. Rumana Uddin",
+  "reason": "Medical appointment",
+  "outTime": "10:30",
+  "returnTime": "13:00",
+  "issuedBy": "Class teacher"
+ },
+ {
+  "id": "GP-2",
+  "date": "2026-11-24",
+  "personType": "Staff",
+  "personName": "E1105 - Md. Abdus Salam",
+  "reason": "Bank work",
+  "outTime": "11:00",
+  "returnTime": "12:30",
+  "issuedBy": "Vice Principal"
+ },
+ {
+  "id": "GP-3",
+  "date": "2026-11-24",
+  "personType": "Student",
+  "personName": "260071 - Md. Zubayer Khan",
+  "reason": "Guardian came to pick up",
+  "outTime": "11:45",
+  "returnTime": "",
+  "issuedBy": "Class teacher"
+ }
+]

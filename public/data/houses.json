@@ -1,0 +1,26 @@
+[
+ {
+  "id": "H-1",
+  "name": "Shahjalal",
+  "color": "Red",
+  "captain": ""
+ },
+ {
+  "id": "H-2",
+  "name": "Titumir",
+  "color": "Blue",
+  "captain": ""
+ },
+ {
+  "id": "H-3",
+  "name": "Nazrul",
+  "color": "Green",
+  "captain": ""
+ },
+ {
+  "id": "H-4",
+  "name": "Rokeya",
+  "color": "Yellow",
+  "captain": ""
+ }
+]

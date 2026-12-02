@@ -6,10 +6,13 @@ import { useAuth } from "../../../../Components/hooks/useAuth";
 import { useToast } from "../../../../Components/hooks/useToast";
 import { useBasePath } from "../../../../Components/hooks/useBasePath";
 import { api } from "../../../../Components/services/api";
-import { canWorkOnBatch } from "../../../../Components/utils/classTeacher";
 import { evaluate } from "../../../../engine/expression";
 import { DEFAULT_FORMULAS } from "../../../../engine/calc";
 import { daysLeft, fmtDate, today } from "../../../../Components/utils/format";
+import { canWorkOnBatch } from "../../../../Components/utils/classTeacher";
+import { partAccess } from "../../../../Components/utils/entryWindows";
+import { pushNotifications } from "../../../../Components/utils/notify";
+import { exportRows, readRows } from "../../../../Components/utils/excel";
 import { ui } from "../../../../theme/ui";
 import PageHeader from "../../../../Components/Shared/PageHeader";
 import Card from "../../../../Components/Shared/Card";
@@ -22,7 +25,7 @@ import Loader from "../../../../Components/Shared/Loader";
 // Marks entry for ONE batch (class + section + subject). Phone friendly: one card per student.
 export default function EntryGridPage() {
   const { examId, batchId } = useParams();
-  const { data, loading } = useCollections(["exams", "batches", "students", "courses", "markDistributions", "marks", "submissions", "statusCodes", "ruleFormulas"]);
+  const { data, loading } = useCollections(["exams", "batches", "students", "courses", "markDistributions", "marks", "submissions", "statusCodes", "ruleFormulas", "entryWindows", "users", "teachers"]);
   const { user, can } = useAuth(); const toast = useToast(); const nav = useNavigate(); const base = useBasePath();
   const [view, setView] = useState("all"); const [vals, setVals] = useState(null); const [errors, setErrors] = useState({}); const [busy, setBusy] = useState(false);
   const exam = data.exams?.find((e) => e.id === examId); const batch = data.batches?.find((b) => b.id === batchId);
@@ -46,9 +49,12 @@ export default function EntryGridPage() {
 
   if (loading || !vals) return (loading || !ctx ? (loading ? <Loader /> : <><PageHeader title="Not found" /><NoteBox tone="warning">This batch or exam does not exist.</NoteBox></>) : <Loader />);
   const sub = data.submissions.find((s) => s.id === `${examId}|${batchId}`);
-  const mineBatch = canWorkOnBatch(data.batches, user.teacherId, batch);
+  const isAdmin = ["it_head", "it_admin"].includes(user.role);
+  const mineBatch = isAdmin || canWorkOnBatch(data.batches, user.teacherId, batch);
   const granted = !!batch.grantUntil && daysLeft(batch.grantUntil) >= 0 && exam.status !== "published";
-  const timeOk = (exam.status === "entry_open" && daysLeft(exam.entryEnd) >= 0) || granted;
+  const timeOk = isAdmin ? exam.status !== "published" : (exam.status === "entry_open" && daysLeft(exam.entryEnd) >= 0) || granted;
+  // per-part date permissions (Marks Input Permission / Grant-Revoke)
+  const access = (key) => (isAdmin ? { open: timeOk } : partAccess({ windows: data.entryWindows || [], exam, batch, teacherId: user.teacherId, comp: key }));
   const allowed = batch.canEnter !== "No";
   const editable = can("entry.marks") && mineBatch && allowed && timeOk && sub?.status !== "submitted";
   const why = !mineBatch ? "This batch belongs to another teacher." : !allowed ? "The IT Head has stopped marks entry for this subject." : sub?.status === "submitted" ? "You already submitted these marks. To change them send a correction request." : exam.status !== "entry_open" && !granted ? "Marks entry is closed for this exam." : !timeOk ? "The last date is over. Ask for more time if needed." : "";
@@ -57,6 +63,34 @@ export default function EntryGridPage() {
   const cname = data.courses.find((c) => c.code === batch.courseCode)?.name;
   const conv = (raw, pr) => evaluate(data.ruleFormulas.find((f) => f.key === "componentConvert")?.expr || DEFAULT_FORMULAS.componentConvert, { raw, pr }, 0);
 
+  // Excel: download a blank sheet for this subject, fill it, upload it. Nothing is saved until you press Save draft or Submit.
+  const colName = (c) => `${c.label} (0-${c.exam})`;
+  const template = () => exportRows(`marks-${batch.program}${batch.section}-${cname}`, students.map((s) => ({ Roll: s.roll, "Student ID": s.id, Name: s.name, ...Object.fromEntries(allComps.map((c) => [colName(c), vals[s.id].comps[c.key] ?? ""])), Status: vals[s.id].status || "" })), "Marks");
+  async function upload(file) {
+    if (!file) return;
+    if (file.size > 2 * 1024 * 1024) { toast.push("The file is too big (limit 2 MB).", "error"); return; }
+    let rows; try { rows = await readRows(file); } catch { toast.push("Could not read this file. Use the Excel template.", "error"); return; }
+    if (!rows.length || !("Student ID" in rows[0])) { toast.push("The sheet needs a 'Student ID' column. Use the Excel template.", "error"); return; }
+    const next = { ...vals }; const bad = []; let used = 0; const codes = new Set(data.statusCodes.map((c) => c.code));
+    rows.forEach((r, i) => {
+      const id = String(r["Student ID"] ?? "").trim(); const st = students.find((s) => s.id === id);
+      if (!st) { bad.push(`Row ${i + 2}: student ${id || "(blank)"} is not in this batch.`); return; }
+      const cur = { comps: { ...next[id].comps }, status: next[id].status };
+      const status = String(r.Status ?? "").trim().toUpperCase();
+      if (status && !codes.has(status)) { bad.push(`Row ${i + 2}: status "${status}" is not valid.`); return; }
+      if (status !== undefined && "Status" in r) cur.status = status;
+      for (const c of allComps) {
+        const raw = r[colName(c)]; if (raw === undefined || raw === "") continue;
+        const n = Number(raw);
+        if (!Number.isFinite(n) || n < 0 || n > c.exam) { bad.push(`Row ${i + 2}, ${c.label}: "${raw}" must be 0 to ${c.exam}.`); continue; }
+        if (!access(c.key).open) { bad.push(`Row ${i + 2}, ${c.label}: this part is closed for you.`); continue; }
+        cur.comps[c.key] = n;
+      }
+      next[id] = cur; used += 1;
+    });
+    setVals(next); setErrors({});
+    toast.push(bad.length ? `${used} rows read. ${bad.length} problem(s): ${bad.slice(0, 3).join(" ")}` : `${used} rows read. Check the marks, then press Save draft.`, bad.length ? "error" : "info");
+  }
   const set = (id, key, v) => { setVals({ ...vals, [id]: { ...vals[id], comps: { ...vals[id].comps, [key]: v } } }); setErrors({ ...errors, [`${id}.${key}`]: "" }); };
   const setStatus = (id, status) => setVals({ ...vals, [id]: { ...vals[id], status } });
   function validate(final) {
@@ -73,7 +107,13 @@ export default function EntryGridPage() {
     await api.upsertMany("marks", recs, `${final ? "Submitted" : "Draft"} ${batch.program}-${batch.section} ${batch.courseCode}`);
     await api.upsertMany("submissions", [{ id: `${examId}|${batchId}`, examId, batchId, status: final ? "submitted" : "draft", updatedAt: today() }], final ? "Submitted" : "Draft saved");
     setBusy(false); toast.push(final ? "Submitted. Thank you! The marks are locked." : "Draft saved. You can come back later.");
-    if (final) nav(`${base}/entry`);
+    if (final) {
+      const boss = data.users.filter((u) => ["it_head"].includes(u.role) && u.status === "Active").map((u) => u.id);
+      const ct = data.batches.filter((b) => b.isClassTeacher === "Yes" && b.program === batch.program && b.section === batch.section && b.version === batch.version).map((b) => data.users.find((u) => u.role === "teacher" && u.teacherId === b.teacherId)?.id).filter((x) => x && x !== user.id);
+      const mkN = (uid, link) => ({ userId: uid, kind: "marks_submitted", link, title: `Marks submitted: ${cname}`, body: `${user.name} submitted ${cname} marks of Class ${batch.program}-${batch.section} for ${exam.name}.` });
+      await pushNotifications([...boss.filter((x) => x !== user.id).map((u) => mkN(u, `/app/it-head/exams/${examId}`)), ...[...new Set(ct)].filter((x) => x !== user.id && !boss.includes(x)).map((u) => mkN(u, "/app/teacher/entry"))]);
+      nav(`${base}/entry`);
+    }
   }
   return (
     <>
@@ -82,6 +122,7 @@ export default function EntryGridPage() {
         note={editable ? <>Type marks for each student. Each box shows the highest possible marks. If a student was absent choose a status instead. Press <b>Save draft</b> any time, and <b>Submit</b> when everything is correct (you cannot change after submit).</> : why} noteTone={editable ? "tip" : "warning"} />
       {!row && <NoteBox tone="warning" className="mb-4">This subject has no mark distribution. Ask the IT Head to set it in Mark distribution.</NoteBox>}
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2"><p className="text-xs text-ink-500">Last date: {fmtDate(exam.entryEnd)}{granted ? ` (extra access until ${fmtDate(batch.grantUntil)})` : ""} - {students.length} students</p>
+        {editable && <div className="flex flex-wrap items-center gap-2"><Button size="sm" variant="secondary" onClick={template}>Excel template</Button><label className="cursor-pointer rounded-lg border border-ink-200 bg-white px-3 py-1.5 text-xs font-semibold text-ink-700 hover:bg-ink-50">Upload filled Excel<input type="file" accept=".xlsx,.xls,.csv" className="hidden" onChange={(e) => { upload(e.target.files?.[0]); e.target.value = ""; }} /></label></div>}
         {allComps.some((c) => c.key.startsWith("mt")) && <div className="inline-flex rounded-lg border border-ink-200 bg-white p-0.5 text-xs font-semibold" role="group" aria-label="Show">{[["all", "All parts"], ["monthly", "Monthly test only"]].map(([k, l]) => <button key={k} type="button" onClick={() => setView(k)} className={`rounded-md px-3 py-1.5 ${view === k ? "bg-brand-600 text-white" : "text-ink-600"}`}>{l}</button>)}</div>}</div>
       <div className="space-y-3">
         {students.map((s) => {
@@ -95,8 +136,8 @@ export default function EntryGridPage() {
               </div>
               <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
                 {comps.map((c) => (
-                  <div key={c.key}><label className={ui.label}>{c.label} <span className="font-normal text-ink-400">/ {c.exam}</span></label>
-                    <input type="number" inputMode="decimal" step="0.5" min="0" max={c.exam} className={`${ui.input} ${errors[`${s.id}.${c.key}`] ? "border-crimson-500" : ""}`} disabled={!editable || !!v.status} value={v.comps[c.key] ?? ""} onChange={(e) => set(s.id, c.key, e.target.value === "" ? "" : Number(e.target.value))} />
+                  <div key={c.key}><label className={ui.label}>{c.label} <span className="font-normal text-ink-400">/ {c.exam}</span></label>{editable && !access(c.key).open && <p className="mb-1 text-[11px] text-amber-700">{access(c.key).reason}</p>}
+                    <input type="number" inputMode="decimal" step="0.5" min="0" max={c.exam} className={`${ui.input} ${errors[`${s.id}.${c.key}`] ? "border-crimson-500" : ""}`} disabled={!editable || !!v.status || !access(c.key).open} value={v.comps[c.key] ?? ""} onChange={(e) => set(s.id, c.key, e.target.value === "" ? "" : Number(e.target.value))} />
                     {errors[`${s.id}.${c.key}`] && <p className={ui.error}>{errors[`${s.id}.${c.key}`]}</p>}</div>))}
               </div>
             </Card>);

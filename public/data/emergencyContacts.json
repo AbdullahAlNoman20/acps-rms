@@ -1,0 +1,38 @@
+[
+ {
+  "id": "EC-1",
+  "name": "Fire service (999)",
+  "role": "Emergency",
+  "phone": "999"
+ },
+ {
+  "id": "EC-2",
+  "name": "Police (Cantonment)",
+  "role": "Emergency",
+  "phone": "01713-398001"
+ },
+ {
+  "id": "EC-3",
+  "name": "Ambulance - CMH Dhaka",
+  "role": "Medical",
+  "phone": "02-8754001"
+ },
+ {
+  "id": "EC-4",
+  "name": "Cantonment Board",
+  "role": "Authority",
+  "phone": "02-9834000"
+ },
+ {
+  "id": "EC-5",
+  "name": "School Principal",
+  "role": "School",
+  "phone": "02-9834876"
+ },
+ {
+  "id": "EC-6",
+  "name": "Security Officer",
+  "role": "School",
+  "phone": "01711-100100"
+ }
+]

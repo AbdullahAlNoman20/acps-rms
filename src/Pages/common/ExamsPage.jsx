@@ -13,7 +13,7 @@ import Loader from "../../Components/Shared/Loader";
 export const NEXT_STEP = {
   setup: "IT Head opens the marks entry window", entry_open: "Teachers enter marks and press Submit", entry_closed: "IT Head runs the calculation",
   calculated: "IT Head checks the results and confirms", verified: "IT Head sends the results to Principal/VP", sent: "Vice Principal reviews, Principal signs",
-  vp_reviewed: "Principal signs", principal_signed: "IT Head publishes the result", published: "Done. Students and parents can see the result", board: "IT Head types the Board result after the Board publishes it",
+  vp_reviewed: "Principal signs", principal_signed: "IT Head publishes the result", published: "Done. Students and parents can see the result",
 };
 
 export default function ExamsPage() {
@@ -26,7 +26,7 @@ export default function ExamsPage() {
     { key: "name", label: "Exam", render: (r) => <span className="font-semibold text-ink-900">{r.name}</span> },
     { key: "programs", label: "Classes", render: (r) => (r.programs.length > 3 ? `${r.programs[0]} to ${r.programs[r.programs.length - 1]}` : r.programs.join(", ")) },
     { key: "status", label: "Status", render: (r) => <StatusBadge status={r.status} /> },
-    { key: "w", label: "Marks entry window", render: (r) => (r.type === "board" ? "-" : <span className="flex flex-wrap items-center gap-2">{fmtDate(r.entryStart)} to {fmtDate(r.entryEnd)} {r.status === "entry_open" && <CountdownBadge date={r.entryEnd} />}</span>) },
+    { key: "w", label: "Marks entry window", render: (r) => (<span className="flex flex-wrap items-center gap-2">{fmtDate(r.entryStart)} to {fmtDate(r.entryEnd)} {r.status === "entry_open" && <CountdownBadge date={r.entryEnd} />}</span>) },
     { key: "n", label: "What happens next", render: (r) => NEXT_STEP[r.status] },
     { key: "o", label: "", render: (r) => <Button to={`${base}/exams/${r.id}`} variant="soft" size="sm" icon={FiArrowRight}>Open</Button> },
   ];

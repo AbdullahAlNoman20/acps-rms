@@ -1,0 +1,22 @@
+[
+ {
+  "id": "SB-1",
+  "date": "2026-11-24",
+  "program": "IX",
+  "section": "A",
+  "period": 3,
+  "absentTeacher": "T01",
+  "substituteTeacher": "T02",
+  "note": "Leave"
+ },
+ {
+  "id": "SB-2",
+  "date": "2026-11-25",
+  "program": "VIII",
+  "section": "A",
+  "period": 5,
+  "absentTeacher": "T03",
+  "substituteTeacher": "T04",
+  "note": "Leave"
+ }
+]

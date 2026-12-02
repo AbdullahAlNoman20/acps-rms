@@ -1,0 +1,52 @@
+[
+ {
+  "id": "Principal",
+  "name": "Principal",
+  "grade": "Gr-1"
+ },
+ {
+  "id": "Vice Principal",
+  "name": "Vice Principal",
+  "grade": "Gr-2"
+ },
+ {
+  "id": "Senior Teacher",
+  "name": "Senior Teacher",
+  "grade": "Gr-4"
+ },
+ {
+  "id": "Assistant Teacher",
+  "name": "Assistant Teacher",
+  "grade": "Gr-6"
+ },
+ {
+  "id": "Accountant",
+  "name": "Accountant",
+  "grade": "Gr-6"
+ },
+ {
+  "id": "Librarian",
+  "name": "Librarian",
+  "grade": "Gr-7"
+ },
+ {
+  "id": "IT Officer",
+  "name": "IT Officer",
+  "grade": "Gr-6"
+ },
+ {
+  "id": "Office Assistant",
+  "name": "Office Assistant",
+  "grade": "Gr-10"
+ },
+ {
+  "id": "Security Guard",
+  "name": "Security Guard",
+  "grade": "Gr-12"
+ },
+ {
+  "id": "Cleaner",
+  "name": "Cleaner",
+  "grade": "Gr-14"
+ }
+]

@@ -1,9 +1,9 @@
 {
   "name": "acps-rms",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
-  "description": "Adamjee Cantonment Public School - Result Management System (frontend, JSON + localStorage data layer)",
+  "description": "Adamjee Cantonment Public School - ERP (SICS, ANS, RMS, LMS, HRM, PMS, IMS, FAMS, CRMS, ISS) - frontend, JSON + localStorage data layer",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -11,7 +11,9 @@
     "seed": "node scripts/generateSeed.mjs",
     "verify:engine": "node scripts/verifyEngine.mjs",
     "test": "vitest run",
-    "docs": "node scripts/exportDocs.mjs"
+    "docs": "node scripts/exportDocs.mjs",
+    "seed:erp": "node scripts/generateErpSeed.mjs",
+    "verify:reports": "node scripts/verifyReports.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",

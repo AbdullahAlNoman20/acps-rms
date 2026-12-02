@@ -1,0 +1,32 @@
+[
+ {
+  "id": "Academic",
+  "name": "Academic",
+  "head": ""
+ },
+ {
+  "id": "Administration",
+  "name": "Administration",
+  "head": ""
+ },
+ {
+  "id": "Accounts",
+  "name": "Accounts",
+  "head": ""
+ },
+ {
+  "id": "Library",
+  "name": "Library",
+  "head": ""
+ },
+ {
+  "id": "IT",
+  "name": "IT",
+  "head": ""
+ },
+ {
+  "id": "Support Staff",
+  "name": "Support Staff",
+  "head": ""
+ }
+]

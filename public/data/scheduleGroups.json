@@ -1,0 +1,38 @@
+[
+ {
+  "id": "SG-1",
+  "name": "Morning Teacher",
+  "checkIn": "07:15",
+  "checkOut": "13:30",
+  "lateAfter": 15,
+  "earlyLeave": 10,
+  "workDays": "Sun,Mon,Tue,Wed,Thu"
+ },
+ {
+  "id": "SG-2",
+  "name": "Day Teacher",
+  "checkIn": "11:45",
+  "checkOut": "17:30",
+  "lateAfter": 15,
+  "earlyLeave": 10,
+  "workDays": "Sun,Mon,Tue,Wed,Thu"
+ },
+ {
+  "id": "SG-3",
+  "name": "Office Staff",
+  "checkIn": "08:00",
+  "checkOut": "16:00",
+  "lateAfter": 15,
+  "earlyLeave": 10,
+  "workDays": "Sun,Mon,Tue,Wed,Thu"
+ },
+ {
+  "id": "SG-4",
+  "name": "Security Guard",
+  "checkIn": "06:00",
+  "checkOut": "23:59",
+  "lateAfter": 0,
+  "earlyLeave": 0,
+  "workDays": "Sun,Mon,Tue,Wed,Thu,Fri,Sat"
+ }
+]

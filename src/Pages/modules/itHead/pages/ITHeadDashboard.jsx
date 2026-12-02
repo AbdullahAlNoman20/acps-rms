@@ -10,13 +10,14 @@ import CountdownBadge from "../../../../Components/Shared/CountdownBadge";
 import FeatureTiles from "../../../../Components/Shared/FeatureTiles";
 import Loader from "../../../../Components/Shared/Loader";
 import { NEXT_STEP } from "../../../common/ExamsPage";
+import ResultsGlance from "./ResultsGlance";
 
 const BASE = "/app/it-head";
 export default function ITHeadDashboard() {
   const { user } = useAuth();
   const { data, loading } = useCollections(["students", "teachers", "exams", "extensions", "corrections", "grace", "tickets", "batches"]);
   if (loading) return <Loader />;
-  const active = data.exams.filter((e) => !["published", "board"].includes(e.status));
+  const active = data.exams.filter((e) => !["published"].includes(e.status));
   const waiting = data.extensions.filter((x) => x.status === "requested").length + data.corrections.filter((x) => x.status === "pending" && x.itHeadApproved !== "Yes").length + data.grace.filter((x) => x.status === "pending").length;
   const open = data.tickets.filter((t) => ["open", "in_progress"].includes(t.status)).length;
   const noTeacher = data.batches.filter((b) => b.isClassTeacher === "Yes").length;
@@ -34,6 +35,7 @@ export default function ITHeadDashboard() {
             </Link></li>))}
         </ul>
       </Card>
+      <ResultsGlance />
       <h2 className="mb-3 text-base font-semibold text-ink-900">What do you want to do?</h2>
       <FeatureTiles tiles={tiles} base={BASE} />
     </>

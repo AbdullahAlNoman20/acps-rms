@@ -1,0 +1,38 @@
+[
+ {
+  "id": "HD-1",
+  "date": "2026-12-16",
+  "title": "Victory Day",
+  "type": "Public"
+ },
+ {
+  "id": "HD-2",
+  "date": "2026-12-25",
+  "title": "Christmas Day",
+  "type": "Public"
+ },
+ {
+  "id": "HD-3",
+  "date": "2026-12-27",
+  "title": "Winter vacation begins",
+  "type": "Vacation"
+ },
+ {
+  "id": "HD-4",
+  "date": "2027-02-21",
+  "title": "International Mother Language Day",
+  "type": "Public"
+ },
+ {
+  "id": "HD-5",
+  "date": "2027-03-26",
+  "title": "Independence Day",
+  "type": "Public"
+ },
+ {
+  "id": "HD-6",
+  "date": "2027-05-01",
+  "title": "May Day",
+  "type": "Public"
+ }
+]

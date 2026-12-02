@@ -1,0 +1,44 @@
+[
+ {
+  "id": "SH-1",
+  "name": "House rent",
+  "kind": "Earning",
+  "calc": "Percent of basic",
+  "value": 50
+ },
+ {
+  "id": "SH-2",
+  "name": "Medical allowance",
+  "kind": "Earning",
+  "calc": "Fixed",
+  "value": 1500
+ },
+ {
+  "id": "SH-3",
+  "name": "Conveyance",
+  "kind": "Earning",
+  "calc": "Fixed",
+  "value": 1000
+ },
+ {
+  "id": "SH-4",
+  "name": "Provident fund",
+  "kind": "Deduction",
+  "calc": "Percent of basic",
+  "value": 5
+ },
+ {
+  "id": "SH-5",
+  "name": "Income tax",
+  "kind": "Deduction",
+  "calc": "Fixed",
+  "value": 0
+ },
+ {
+  "id": "SH-6",
+  "name": "Absent day deduction",
+  "kind": "Deduction",
+  "calc": "Fixed",
+  "value": 0
+ }
+]

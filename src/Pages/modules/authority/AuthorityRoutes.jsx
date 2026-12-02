@@ -6,7 +6,6 @@ import ResultsPage from "../../common/ResultsPage";
 import ResultViewPage from "../../common/ResultViewPage";
 import ReportsHub from "../../common/ReportsHub";
 import ReportRunner from "../../common/ReportRunner";
-import SscPage from "../../common/SscPage";
 import YearEndPage from "../../common/YearEndPage";
 import ExtensionsPage from "../../common/ExtensionsPage";
 import CorrectionsPage from "../../common/CorrectionsPage";
@@ -31,7 +30,7 @@ const AuthorityRoutes = [
   { path: "exams", element: <ExamsPage /> }, { path: "exams/:id", element: <ExamDetailPage /> },
   { path: "results", element: <ResultsPage /> }, { path: "results/view/:studentId/:scope", element: <ResultViewPage /> },
   { path: "reports", element: <ReportsHub /> }, { path: "reports/:type", element: <ReportRunner /> },
-  { path: "ssc", element: <SscPage /> }, { path: "year-end", element: <YearEndPage /> },
+  { path: "year-end", element: <YearEndPage /> },
   { path: "extensions", element: <ExtensionsPage /> }, { path: "corrections", element: <CorrectionsPage /> },
   { path: "grace", element: <GracePage /> }, { path: "special-pass", element: <SpecialPassPage /> },
   { path: "data/:entity", element: <CrudPage /> }, { path: "data/:entity/:id", element: <CrudPage /> },

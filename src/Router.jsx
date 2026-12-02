@@ -11,6 +11,7 @@ import { MODULE_ROLES } from "./Components/constants/roles";
 
 import ITHeadLayout from "./Pages/modules/itHead/layout/ITHeadLayout";
 import ITHeadRoutes from "./Pages/modules/itHead/ITHeadRoutes";
+import PublicResultPage from "./Pages/Public/PublicResultPage";
 import TeacherLayout from "./Pages/modules/teacher/layout/TeacherLayout";
 import TeacherRoutes from "./Pages/modules/teacher/TeacherRoutes";
 import AuthorityLayout from "./Pages/modules/authority/layout/AuthorityLayout";
@@ -23,6 +24,7 @@ const guard = (roles, el) => <RoleRoute allowedRoles={roles}>{el}</RoleRoute>;
 export const routes = [
   { path: "/", element: <Root />, children: [{ index: true, element: <Home /> }] },
   { path: "/login", element: <Login /> },
+  { path: "/result-check", element: <PublicResultPage /> },
   { path: "/unauthorized", element: <Unauthorized /> },
   { path: "/app/it-head", element: guard(MODULE_ROLES.itHead, <ITHeadLayout />), children: ITHeadRoutes },
   { path: "/app/teacher", element: guard(MODULE_ROLES.teacher, <TeacherLayout />), children: TeacherRoutes },

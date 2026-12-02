@@ -68,40 +68,6 @@
   }
  },
  {
-  "id": "ssc-1",
-  "scope": "ssc",
-  "label": "Failed the Final Test: not eligible for SSC",
-  "enabled": "Yes",
-  "when": [
-   {
-    "field": "finalTestPassed",
-    "op": "=",
-    "value": "0"
-   }
-  ],
-  "then": {
-   "action": "eligibility",
-   "value": "Not eligible"
-  }
- },
- {
-  "id": "ssc-2",
-  "scope": "ssc",
-  "label": "Attendance below 50: not eligible for SSC",
-  "enabled": "Yes",
-  "when": [
-   {
-    "field": "attendancePercent",
-    "op": "<",
-    "value": "50"
-   }
-  ],
-  "then": {
-   "action": "eligibility",
-   "value": "Not eligible"
-  }
- },
- {
   "id": "rs-1",
   "scope": "result",
   "label": "Mark students on the 33 rule",

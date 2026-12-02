@@ -1,0 +1,38 @@
+[
+ {
+  "id": "RQ-1",
+  "date": "2026-11-18",
+  "department": "Academic",
+  "itemId": "IT-2",
+  "qty": 10,
+  "requestedBy": "Head of dept.",
+  "status": "Pending"
+ },
+ {
+  "id": "RQ-2",
+  "date": "2026-11-18",
+  "department": "Library",
+  "itemId": "IT-1",
+  "qty": 5,
+  "requestedBy": "Head of dept.",
+  "status": "Approved"
+ },
+ {
+  "id": "RQ-3",
+  "date": "2026-11-18",
+  "department": "Science Lab",
+  "itemId": "IT-12",
+  "qty": 12,
+  "requestedBy": "Head of dept.",
+  "status": "Issued"
+ },
+ {
+  "id": "RQ-4",
+  "date": "2026-11-18",
+  "department": "Administration",
+  "itemId": "IT-7",
+  "qty": 1,
+  "requestedBy": "Head of dept.",
+  "status": "Pending"
+ }
+]

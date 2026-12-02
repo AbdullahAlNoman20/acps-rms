@@ -27,7 +27,7 @@ export const shadows = {
 // Status -> badge tone (used by <StatusBadge />). Tones map to Tailwind color families.
 export const STATUS_TONES = {
   setup: "gray", entry_open: "blue", entry_closed: "amber", calculated: "violet", verified: "teal",
-  sent: "orange", vp_reviewed: "indigo", principal_signed: "green", published: "green", board: "gray",
+  sent: "orange", vp_reviewed: "indigo", principal_signed: "green", published: "green",
   draft: "gray", submitted: "blue", locked: "green", missing: "red", requested: "amber",
   recommended: "blue", approved: "green", rejected: "red", pending: "amber", applied: "green",
   open: "amber", in_progress: "blue", resolved: "green", closed: "gray",

@@ -1,0 +1,182 @@
+[
+ {
+  "id": "SM-I-1",
+  "date": "2026-10-05",
+  "itemId": "IT-1",
+  "type": "In",
+  "qty": 20,
+  "rate": 40,
+  "party": "Dhaka Stationers",
+  "note": "Purchase"
+ },
+ {
+  "id": "SM-O-1",
+  "date": "2026-11-10",
+  "itemId": "IT-1",
+  "type": "Out",
+  "qty": 15,
+  "rate": 0,
+  "party": "Academic",
+  "note": "Issued"
+ },
+ {
+  "id": "SM-I-2",
+  "date": "2026-10-05",
+  "itemId": "IT-2",
+  "type": "In",
+  "qty": 23,
+  "rate": 65,
+  "party": "Dhaka Stationers",
+  "note": "Purchase"
+ },
+ {
+  "id": "SM-I-3",
+  "date": "2026-10-05",
+  "itemId": "IT-3",
+  "type": "In",
+  "qty": 26,
+  "rate": 90,
+  "party": "Dhaka Stationers",
+  "note": "Purchase"
+ },
+ {
+  "id": "SM-O-3",
+  "date": "2026-11-10",
+  "itemId": "IT-3",
+  "type": "Out",
+  "qty": 17,
+  "rate": 0,
+  "party": "Academic",
+  "note": "Issued"
+ },
+ {
+  "id": "SM-I-4",
+  "date": "2026-10-05",
+  "itemId": "IT-4",
+  "type": "In",
+  "qty": 29,
+  "rate": 115,
+  "party": "Dhaka Stationers",
+  "note": "Purchase"
+ },
+ {
+  "id": "SM-I-5",
+  "date": "2026-10-05",
+  "itemId": "IT-5",
+  "type": "In",
+  "qty": 32,
+  "rate": 140,
+  "party": "Dhaka Stationers",
+  "note": "Purchase"
+ },
+ {
+  "id": "SM-O-5",
+  "date": "2026-11-10",
+  "itemId": "IT-5",
+  "type": "Out",
+  "qty": 19,
+  "rate": 0,
+  "party": "Academic",
+  "note": "Issued"
+ },
+ {
+  "id": "SM-I-6",
+  "date": "2026-10-05",
+  "itemId": "IT-6",
+  "type": "In",
+  "qty": 35,
+  "rate": 165,
+  "party": "Dhaka Stationers",
+  "note": "Purchase"
+ },
+ {
+  "id": "SM-I-7",
+  "date": "2026-10-05",
+  "itemId": "IT-7",
+  "type": "In",
+  "qty": 38,
+  "rate": 190,
+  "party": "Dhaka Stationers",
+  "note": "Purchase"
+ },
+ {
+  "id": "SM-O-7",
+  "date": "2026-11-10",
+  "itemId": "IT-7",
+  "type": "Out",
+  "qty": 21,
+  "rate": 0,
+  "party": "Academic",
+  "note": "Issued"
+ },
+ {
+  "id": "SM-I-8",
+  "date": "2026-10-05",
+  "itemId": "IT-8",
+  "type": "In",
+  "qty": 41,
+  "rate": 215,
+  "party": "Dhaka Stationers",
+  "note": "Purchase"
+ },
+ {
+  "id": "SM-I-9",
+  "date": "2026-10-05",
+  "itemId": "IT-9",
+  "type": "In",
+  "qty": 44,
+  "rate": 240,
+  "party": "Dhaka Stationers",
+  "note": "Purchase"
+ },
+ {
+  "id": "SM-O-9",
+  "date": "2026-11-10",
+  "itemId": "IT-9",
+  "type": "Out",
+  "qty": 23,
+  "rate": 0,
+  "party": "Academic",
+  "note": "Issued"
+ },
+ {
+  "id": "SM-I-10",
+  "date": "2026-10-05",
+  "itemId": "IT-10",
+  "type": "In",
+  "qty": 47,
+  "rate": 265,
+  "party": "Dhaka Stationers",
+  "note": "Purchase"
+ },
+ {
+  "id": "SM-I-11",
+  "date": "2026-10-05",
+  "itemId": "IT-11",
+  "type": "In",
+  "qty": 50,
+  "rate": 290,
+  "party": "Dhaka Stationers",
+  "note": "Purchase"
+ },
+ {
+  "id": "SM-O-11",
+  "date": "2026-11-10",
+  "itemId": "IT-11",
+  "type": "Out",
+  "qty": 25,
+  "rate": 0,
+  "party": "Academic",
+  "note": "Issued"
+ },
+ {
+  "id": "SM-I-12",
+  "date": "2026-10-05",
+  "itemId": "IT-12",
+  "type": "In",
+  "qty": 53,
+  "rate": 315,
+  "party": "Dhaka Stationers",
+  "note": "Purchase"
+ }
+]

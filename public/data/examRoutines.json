@@ -1,0 +1,156 @@
+[
+ {
+  "id": "ER-IX-1",
+  "examId": "2026-final",
+  "program": "IX",
+  "version": "Bangla",
+  "courseCode": "101",
+  "date": "2026-12-01",
+  "time": "10:00",
+  "duration": "3 hours",
+  "room": "Room 101"
+ },
+ {
+  "id": "ER-IX-2",
+  "examId": "2026-final",
+  "program": "IX",
+  "version": "Bangla",
+  "courseCode": "107",
+  "date": "2026-12-03",
+  "time": "10:00",
+  "duration": "3 hours",
+  "room": "Room 101"
+ },
+ {
+  "id": "ER-IX-3",
+  "examId": "2026-final",
+  "program": "IX",
+  "version": "Bangla",
+  "courseCode": "109",
+  "date": "2026-12-05",
+  "time": "10:00",
+  "duration": "3 hours",
+  "room": "Room 101"
+ },
+ {
+  "id": "ER-IX-4",
+  "examId": "2026-final",
+  "program": "IX",
+  "version": "Bangla",
+  "courseCode": "111",
+  "date": "2026-12-07",
+  "time": "10:00",
+  "duration": "3 hours",
+  "room": "Room 101"
+ },
+ {
+  "id": "ER-IX-5",
+  "examId": "2026-final",
+  "program": "IX",
+  "version": "Bangla",
+  "courseCode": "112",
+  "date": "2026-12-09",
+  "time": "10:00",
+  "duration": "3 hours",
+  "room": "Room 101"
+ },
+ {
+  "id": "ER-IX-6",
+  "examId": "2026-final",
+  "program": "IX",
+  "version": "Bangla",
+  "courseCode": "113",
+  "date": "2026-12-11",
+  "time": "10:00",
+  "duration": "3 hours",
+  "room": "Room 101"
+ },
+ {
+  "id": "ER-IX-7",
+  "examId": "2026-final",
+  "program": "IX",
+  "version": "Bangla",
+  "courseCode": "114",
+  "date": "2026-12-13",
+  "time": "10:00",
+  "duration": "3 hours",
+  "room": "Room 101"
+ },
+ {
+  "id": "ER-X-1",
+  "examId": "2026-final",
+  "program": "X",
+  "version": "Bangla",
+  "courseCode": "101",
+  "date": "2026-12-01",
+  "time": "10:00",
+  "duration": "3 hours",
+  "room": "Room 102"
+ },
+ {
+  "id": "ER-X-2",
+  "examId": "2026-final",
+  "program": "X",
+  "version": "Bangla",
+  "courseCode": "107",
+  "date": "2026-12-03",
+  "time": "10:00",
+  "duration": "3 hours",
+  "room": "Room 102"
+ },
+ {
+  "id": "ER-X-3",
+  "examId": "2026-final",
+  "program": "X",
+  "version": "Bangla",
+  "courseCode": "109",
+  "date": "2026-12-05",
+  "time": "10:00",
+  "duration": "3 hours",
+  "room": "Room 102"
+ },
+ {
+  "id": "ER-X-4",
+  "examId": "2026-final",
+  "program": "X",
+  "version": "Bangla",
+  "courseCode": "111",
+  "date": "2026-12-07",
+  "time": "10:00",
+  "duration": "3 hours",
+  "room": "Room 102"
+ },
+ {
+  "id": "ER-X-5",
+  "examId": "2026-final",
+  "program": "X",
+  "version": "Bangla",
+  "courseCode": "112",
+  "date": "2026-12-09",
+  "time": "10:00",
+  "duration": "3 hours",
+  "room": "Room 102"
+ },
+ {
+  "id": "ER-X-6",
+  "examId": "2026-final",
+  "program": "X",
+  "version": "Bangla",
+  "courseCode": "113",
+  "date": "2026-12-11",
+  "time": "10:00",
+  "duration": "3 hours",
+  "room": "Room 102"
+ },
+ {
+  "id": "ER-X-7",
+  "examId": "2026-final",
+  "program": "X",
+  "version": "Bangla",
+  "courseCode": "114",
+  "date": "2026-12-13",
+  "time": "10:00",
+  "duration": "3 hours",
+  "room": "Room 102"
+ }
+]

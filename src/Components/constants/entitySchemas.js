@@ -2,6 +2,7 @@
 // Excel export, custom fields and audit logging from these definitions. To add a new list: add a schema here.
 import { ROLE_OPTIONS } from "./roles";
 import { EXAM_STATUS_OPTIONS } from "./examStatus";
+import { ERP_ENTITIES } from "./erpSchemas";
 
 const from = (collection, extra = {}) => ({ collection, ...extra });
 const YN = ["Yes", "No"];
@@ -89,16 +90,9 @@ export const ENTITIES = {
     title: "SMS templates", single: "Template", collection: "smsTemplates", perm: "sms.send", group: "Communicate", note: "Words in {braces} are replaced for each student: {name} {class} {section} {exam}.",
     columns: ["name", "text"], fields: [text("name", "Template name", { required: true }), { key: "text", label: "Message", type: "textarea", required: true }],
   },
-  boardResults: {
-    title: "SSC board results", single: "Board result", collection: "boardResults", perm: "board.manage", group: "Exams", note: "Type the SSC result given by the Board for each Class X student. The student sees it in the Student portal.",
-    columns: ["studentId", "roll", "registration", "year", "group", "gpa", "status"], searchKeys: ["studentId", "registration"],
-    fields: [{ key: "studentId", label: "Student", type: "select", optionsFrom: from("students", { value: "id", labelTpl: "{id} - {name}" }), required: true }, text("roll", "Board roll"), text("registration", "Registration no"), text("year", "Exam year"),
-      sel("group", "Group", ["Science", "Commerce", "Arts"]), num("gpa", "GPA", { min: 0, max: 5 }), sel("status", "Status", ["Passed", "Failed", "Pending"], { required: true }),
-      { key: "subjects", label: "Subject results", type: "rows", addLabel: "Add subject", rowTitle: "Subject", columns: [{ key: "code", label: "Code", type: "text" }, { key: "name", label: "Subject", type: "text" }, { key: "letter", label: "Grade", type: "text" }, { key: "gp", label: "GP", type: "number" }] }],
-  },
   examSchemes: {
     title: "Exam schemes", single: "Exam scheme", collection: "examSchemes", perm: "setup.manage", group: "Exams", canCopy: true,
-    note: "A scheme says which exams a class has and how much each counts. Class I-IX: First, Second, Final. Class X: First, Second, Pre-Test, Final Test, then the SSC Board exam. Weights of school exams should add up to 100.",
+    note: "A scheme says which exams a class has and how much each counts. Class I-IX: First, Second, Final. Class X: First, Second, Pre-Test, Final Test. Weights of school exams should add up to 100.",
     columns: ["name", "programs", "method", "note"],
     fields: [text("name", "Scheme name", { required: true }), { key: "programs", label: "Classes", type: "multi", optionsFrom: from("programs") }, sel("method", "How to combine", ["Weighted", "Average", "Best of N"], { required: true }), text("note", "Note"),
       { key: "exams", label: "Exams in this scheme", type: "rows", addLabel: "Add exam", rowTitle: "Exam", columns: [text("key", "Short key", { help: "first, second, final, pretest..." }), text("name", "Exam name"), sel("type", "Type", ["school", "board"]), num("weight", "Weight %"), sel("include", "Count in total?", YN)] }],
@@ -145,4 +139,5 @@ export const ENTITIES = {
   },
 };
 
+Object.assign(ENTITIES, ERP_ENTITIES); // ERP module lists (SICS, ANS, LMS, HRM, PMS, IMS, FAMS, CRMS, ISS)
 export const ENTITY_GROUPS = ["Academic lists", "Course setup", "Exams", "People", "Customize", "Communicate"];

@@ -41,12 +41,12 @@
  },
  {
   "id": "class10",
-  "name": "Class X (SSC route)",
+  "name": "Class X",
   "programs": [
    "X"
   ],
   "method": "Weighted",
-  "note": "Four school exams, then the SSC Board Exam. Weights are an assumption.",
+  "note": "Four school exams. Weights are an assumption.",
   "exams": [
    {
     "key": "first",
@@ -75,13 +75,6 @@
     "type": "school",
     "weight": 35,
     "include": "Yes"
-   },
-   {
-    "key": "ssc",
-    "name": "SSC (Board Exam)",
-    "type": "board",
-    "weight": 0,
-    "include": "No"
    }
   ]
  }

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "TA-1",
+  "studentId": "260006",
+  "routeId": "TR-1",
+  "stop": "Stop A",
+  "since": "2026-01-10"
+ },
+ {
+  "id": "TA-2",
+  "studentId": "260007",
+  "routeId": "TR-2",
+  "stop": "Stop B",
+  "since": "2026-01-10"
+ },
+ {
+  "id": "TA-3",
+  "studentId": "260008",
+  "routeId": "TR-3",
+  "stop": "Stop C",
+  "since": "2026-01-10"
+ },
+ {
+  "id": "TA-4",
+  "studentId": "260009",
+  "routeId": "TR-1",
+  "stop": "Stop A",
+  "since": "2026-01-10"
+ },
+ {
+  "id": "TA-5",
+  "studentId": "260010",
+  "routeId": "TR-2",
+  "stop": "Stop B",
+  "since": "2026-01-10"
+ },
+ {
+  "id": "TA-6",
+  "studentId": "260011",
+  "routeId": "TR-3",
+  "stop": "Stop C",
+  "since": "2026-01-10"
+ },
+ {
+  "id": "TA-7",
+  "studentId": "260012",
+  "routeId": "TR-1",
+  "stop": "Stop A",
+  "since": "2026-01-10"
+ },
+ {
+  "id": "TA-8",
+  "studentId": "260013",
+  "routeId": "TR-2",
+  "stop": "Stop B",
+  "since": "2026-01-10"
+ },
+ {
+  "id": "TA-9",
+  "studentId": "260014",
+  "routeId": "TR-3",
+  "stop": "Stop C",
+  "since": "2026-01-10"
+ }
+]

@@ -1,0 +1,178 @@
+[
+ {
+  "id": "FH-T-I",
+  "name": "Tuition fee",
+  "program": "I",
+  "session": "2026",
+  "amount": 1800,
+  "frequency": "Monthly"
+ },
+ {
+  "id": "FH-E-I",
+  "name": "Exam fee",
+  "program": "I",
+  "session": "2026",
+  "amount": 600,
+  "frequency": "Yearly"
+ },
+ {
+  "id": "FH-T-II",
+  "name": "Tuition fee",
+  "program": "II",
+  "session": "2026",
+  "amount": 1800,
+  "frequency": "Monthly"
+ },
+ {
+  "id": "FH-E-II",
+  "name": "Exam fee",
+  "program": "II",
+  "session": "2026",
+  "amount": 600,
+  "frequency": "Yearly"
+ },
+ {
+  "id": "FH-T-III",
+  "name": "Tuition fee",
+  "program": "III",
+  "session": "2026",
+  "amount": 1800,
+  "frequency": "Monthly"
+ },
+ {
+  "id": "FH-E-III",
+  "name": "Exam fee",
+  "program": "III",
+  "session": "2026",
+  "amount": 600,
+  "frequency": "Yearly"
+ },
+ {
+  "id": "FH-T-IV",
+  "name": "Tuition fee",
+  "program": "IV",
+  "session": "2026",
+  "amount": 1800,
+  "frequency": "Monthly"
+ },
+ {
+  "id": "FH-E-IV",
+  "name": "Exam fee",
+  "program": "IV",
+  "session": "2026",
+  "amount": 600,
+  "frequency": "Yearly"
+ },
+ {
+  "id": "FH-T-V",
+  "name": "Tuition fee",
+  "program": "V",
+  "session": "2026",
+  "amount": 1800,
+  "frequency": "Monthly"
+ },
+ {
+  "id": "FH-E-V",
+  "name": "Exam fee",
+  "program": "V",
+  "session": "2026",
+  "amount": 600,
+  "frequency": "Yearly"
+ },
+ {
+  "id": "FH-T-VI",
+  "name": "Tuition fee",
+  "program": "VI",
+  "session": "2026",
+  "amount": 2200,
+  "frequency": "Monthly"
+ },
+ {
+  "id": "FH-E-VI",
+  "name": "Exam fee",
+  "program": "VI",
+  "session": "2026",
+  "amount": 600,
+  "frequency": "Yearly"
+ },
+ {
+  "id": "FH-T-VII",
+  "name": "Tuition fee",
+  "program": "VII",
+  "session": "2026",
+  "amount": 2200,
+  "frequency": "Monthly"
+ },
+ {
+  "id": "FH-E-VII",
+  "name": "Exam fee",
+  "program": "VII",
+  "session": "2026",
+  "amount": 600,
+  "frequency": "Yearly"
+ },
+ {
+  "id": "FH-T-VIII",
+  "name": "Tuition fee",
+  "program": "VIII",
+  "session": "2026",
+  "amount": 2200,
+  "frequency": "Monthly"
+ },
+ {
+  "id": "FH-E-VIII",
+  "name": "Exam fee",
+  "program": "VIII",
+  "session": "2026",
+  "amount": 600,
+  "frequency": "Yearly"
+ },
+ {
+  "id": "FH-T-IX",
+  "name": "Tuition fee",
+  "program": "IX",
+  "session": "2026",
+  "amount": 2800,
+  "frequency": "Monthly"
+ },
+ {
+  "id": "FH-E-IX",
+  "name": "Exam fee",
+  "program": "IX",
+  "session": "2026",
+  "amount": 600,
+  "frequency": "Yearly"
+ },
+ {
+  "id": "FH-T-X",
+  "name": "Tuition fee",
+  "program": "X",
+  "session": "2026",
+  "amount": 2800,
+  "frequency": "Monthly"
+ },
+ {
+  "id": "FH-E-X",
+  "name": "Exam fee",
+  "program": "X",
+  "session": "2026",
+  "amount": 600,
+  "frequency": "Yearly"
+ },
+ {
+  "id": "FH-ADM",
+  "name": "Admission fee",
+  "program": "",
+  "session": "2026",
+  "amount": 5000,
+  "frequency": "One time"
+ },
+ {
+  "id": "FH-SES",
+  "name": "Session charge",
+  "program": "",
+  "session": "2026",
+  "amount": 2500,
+  "frequency": "Yearly"
+ }
+]

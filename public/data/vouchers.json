@@ -1,0 +1,134 @@
+[
+ {
+  "id": "V-1",
+  "no": "V-26100",
+  "date": "2026-11-02",
+  "type": "Receipt",
+  "debit": "1001",
+  "credit": "4001",
+  "amount": 190000,
+  "narration": "Tuition fee collection (November, week 1)",
+  "status": "Posted"
+ },
+ {
+  "id": "V-2",
+  "no": "V-26101",
+  "date": "2026-11-03",
+  "type": "Receipt",
+  "debit": "1002",
+  "credit": "4001",
+  "amount": 240000,
+  "narration": "Tuition fee collection (bank deposit)",
+  "status": "Posted"
+ },
+ {
+  "id": "V-3",
+  "no": "V-26102",
+  "date": "2026-11-04",
+  "type": "Receipt",
+  "debit": "1001",
+  "credit": "4002",
+  "amount": 45000,
+  "narration": "Admission fees",
+  "status": "Posted"
+ },
+ {
+  "id": "V-4",
+  "no": "V-26103",
+  "date": "2026-11-05",
+  "type": "Receipt",
+  "debit": "1001",
+  "credit": "4003",
+  "amount": 36000,
+  "narration": "Exam fees",
+  "status": "Posted"
+ },
+ {
+  "id": "V-5",
+  "no": "V-26104",
+  "date": "2026-11-06",
+  "type": "Payment",
+  "debit": "5001",
+  "credit": "1002",
+  "amount": 410000,
+  "narration": "Salary of October",
+  "status": "Posted"
+ },
+ {
+  "id": "V-6",
+  "no": "V-26105",
+  "date": "2026-11-07",
+  "type": "Payment",
+  "debit": "5002",
+  "credit": "1002",
+  "amount": 38500,
+  "narration": "Electricity and water bill",
+  "status": "Posted"
+ },
+ {
+  "id": "V-7",
+  "no": "V-26106",
+  "date": "2026-11-08",
+  "type": "Payment",
+  "debit": "5003",
+  "credit": "1001",
+  "amount": 12400,
+  "narration": "Stationery purchase",
+  "status": "Posted"
+ },
+ {
+  "id": "V-8",
+  "no": "V-26107",
+  "date": "2026-11-09",
+  "type": "Payment",
+  "debit": "5004",
+  "credit": "1001",
+  "amount": 22000,
+  "narration": "Classroom repair",
+  "status": "Posted"
+ },
+ {
+  "id": "V-9",
+  "no": "V-26108",
+  "date": "2026-11-10",
+  "type": "Payment",
+  "debit": "5005",
+  "credit": "1002",
+  "amount": 54000,
+  "narration": "Bus fuel and repair",
+  "status": "Posted"
+ },
+ {
+  "id": "V-10",
+  "no": "V-26109",
+  "date": "2026-11-11",
+  "type": "Journal",
+  "debit": "1002",
+  "credit": "1001",
+  "amount": 150000,
+  "narration": "Cash deposited to bank",
+  "status": "Posted"
+ },
+ {
+  "id": "V-11",
+  "no": "V-26110",
+  "date": "2026-11-12",
+  "type": "Receipt",
+  "debit": "1001",
+  "credit": "4004",
+  "amount": 8000,
+  "narration": "Canteen rent",
+  "status": "Posted"
+ },
+ {
+  "id": "V-12",
+  "no": "V-26111",
+  "date": "2026-11-13",
+  "type": "Payment",
+  "debit": "5003",
+  "credit": "1001",
+  "amount": 6200,
+  "narration": "Exam paper printing",
+  "status": "Posted"
+ }
+]
